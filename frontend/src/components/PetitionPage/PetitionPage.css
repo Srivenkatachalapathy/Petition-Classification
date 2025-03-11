@@ -1,0 +1,228 @@
+.petition-page {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    padding: 2rem 0;
+  }
+  
+  .petition-container {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .petition-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .petition-header {
+    background-color: #4338ca;
+    padding: 1rem 1.5rem;
+  }
+  
+  .petition-header-content {
+    display: flex;
+    align-items: center;
+  }
+  
+  .petition-icon {
+    height: 1.5rem;
+    width: 1.5rem;
+    color: white;
+    margin-right: 0.5rem;
+  }
+  
+  .petition-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: white;
+  }
+  
+  .petition-form {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .petition-form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .petition-form-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group.full-width {
+    grid-column: 1 / -1;
+  }
+  
+  .form-group label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-input, .form-textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s;
+  }
+  
+  .form-input:focus, .form-textarea:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  }
+  
+  .file-upload-container {
+    margin-top: 1rem;
+  }
+  
+  .file-upload-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+  }
+  
+  .file-upload-area {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+    border: 2px dashed #d1d5db;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .file-upload-area:hover {
+    border-color: #9ca3af;
+  }
+  
+  .file-upload-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .upload-icon {
+    height: 3rem;
+    width: 3rem;
+    color: #9ca3af;
+    margin-bottom: 1rem;
+  }
+  
+  .file-upload-text {
+    display: flex;
+    font-size: 0.875rem;
+    color: #4b5563;
+    margin-bottom: 0.5rem;
+  }
+  
+  .file-upload-button {
+    cursor: pointer;
+    font-weight: 500;
+    color: #4338ca;
+  }
+  
+  .file-upload-button:hover {
+    color: #4f46e5;
+  }
+  
+  .file-upload-or {
+    margin-left: 0.25rem;
+  }
+  
+  .file-upload-info {
+    font-size: 0.75rem;
+    color: #6b7280;
+  }
+  
+  .file-selected {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    color: #4338ca;
+  }
+  
+  .terms-container {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 1rem;
+  }
+  
+  .checkbox-container {
+    display: flex;
+    align-items: center;
+    height: 1.25rem;
+  }
+  
+  .checkbox-input {
+    height: 1rem;
+    width: 1rem;
+    color: #4338ca;
+    border-color: #d1d5db;
+    border-radius: 0.25rem;
+  }
+  
+  .terms-text {
+    margin-left: 0.75rem;
+    font-size: 0.875rem;
+  }
+  
+  .terms-label {
+    font-weight: 500;
+    color: #374151;
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+  }
+  
+  .submit-button {
+    display: inline-flex;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: white;
+    background-color: #4338ca;
+    transition: all 0.2s;
+  }
+  
+  .submit-button:hover:not(.disabled) {
+    background-color: #4f46e5;
+  }
+  
+  .submit-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.5);
+  }
+  
+  .submit-button.disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+  }

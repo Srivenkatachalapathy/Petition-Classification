@@ -1,0 +1,291 @@
+import React, { useState, useEffect } from 'react';
+import { 
+  FileText, 
+  Clock, 
+  CheckCircle, 
+  XCircle, 
+  AlertCircle,
+  Search,
+  LogOut,
+  Filter
+} from 'lucide-react';
+import './Dashboard.css';
+import Header from '../Header/Header';
+
+
+// Define the structure of a petition
+const Dashboard = () => {
+  // State to store petitions and loading status
+  const [petitions, setPetitions] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [filter, setFilter] = useState('all');
+  const [searchQuery, setSearchQuery] = useState('');
+
+  // Fetch petitions when component loads
+  useEffect(() => {
+    setTimeout(() => {
+      // Sample petition data
+      const samplePetitions = [
+        { id: 'PET-2025-001', petitioner: 'Rahul Sharma', type: 'Land Dispute', status: 'pending', date: '2025-04-10' },
+        { id: 'PET-2025-002', petitioner: 'Priya Patel', type: 'Property Tax', status: 'approved', date: '2025-04-09' },
+        { id: 'PET-2025-003', petitioner: 'Amit Kumar', type: 'Building Permit', status: 'rejected', date: '2025-04-08' },
+        { id: 'PET-2025-004', petitioner: 'Sneha Gupta', type: 'Water Connection', status: 'pending', date: '2025-04-07' },
+        { id: 'PET-2025-005', petitioner: 'Vikram Singh', type: 'Road Repair', status: 'approved', date: '2025-04-06' },
+        { id: 'PET-2025-006', petitioner: 'Neha Reddy', type: 'Electricity Issue', status: 'pending', date: '2025-04-05' },
+        { id: 'PET-2025-007', petitioner: 'Rajesh Verma', type: 'Sanitation', status: 'rejected', date: '2025-04-04' },
+        { id: 'PET-2025-008', petitioner: 'Ananya Desai', type: 'Public Park', status: 'approved', date: '2025-04-03' },
+      ];
+      
+      setPetitions(samplePetitions);
+      setLoading(false);
+    }, 1500); // Wait 1.5 seconds to simulate loading
+  }, []);
+
+  // Update filter when button is clicked
+  const handleFilterChange = (newFilter) => {
+    setFilter(newFilter);
+  };
+
+  // Update search text when typing
+  const handleSearch = (event) => {
+    setSearchQuery(event.target.value);
+  };
+
+  // Choose the right icon for each status
+  const getStatusIcon = (status) => {
+    if (status === 'pending') return <Clock className="status-icon pending" />;
+    if (status === 'approved') return <CheckCircle className="status-icon approved" />;
+    if (status === 'rejected') return <XCircle className="status-icon rejected" />;
+    return <AlertCircle className="status-icon" />;
+  };
+
+  // Set the right class for status badges
+  const getStatusClass = (status) => {
+    if (status === 'pending') return 'status-badge pending';
+    if (status === 'approved') return 'status-badge approved';
+    if (status === 'rejected') return 'status-badge rejected';
+    return 'status-badge';
+  };
+
+  // Filter petitions based on status and search
+  const filteredPetitions = petitions.filter(petition => {
+    // Check filter
+    if (filter !== 'all' && petition.status !== filter) {
+      return false;
+    }
+    
+    // Check search
+    if (searchQuery) {
+      const query = searchQuery.toLowerCase();
+      return (
+        petition.id.toLowerCase().includes(query) ||
+        petition.petitioner.toLowerCase().includes(query) ||
+        petition.type.toLowerCase().includes(query)
+      );
+    }
+    
+    return true;
+  });
+
+  return (
+    <>
+    <Header/>
+    <div className="dashboard-page">
+      {/* Navigation Bar */}
+      <nav className="dashboard-nav">
+        <div className="dashboard-nav-container">
+          <div className="dashboard-nav-content">
+            <div className="dashboard-logo">
+              <FileText className="dashboard-logo-icon" />
+              <span className="dashboard-logo-text">Petition Management</span>
+            </div>
+            <div className="dashboard-user">
+              <span className="dashboard-user-id">Officer ID: OFF-2025-001</span>
+              <button className="dashboard-logout-button">
+                <LogOut className="dashboard-logout-icon" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div className="dashboard-content">
+        {/* Statistics Section */}
+        <div className="dashboard-stats">
+          <div className="dashboard-stat-card">
+            <div className="dashboard-stat-content">
+              <div className="dashboard-stat-icon-container">
+                <FileText className="dashboard-stat-icon" />
+              </div>
+              <div className="dashboard-stat-info">
+                <div className="dashboard-stat-label">Total Petitions</div>
+                <div className="dashboard-stat-value">{loading ? '...' : petitions.length}</div>
+              </div>
+            </div>
+          </div>
+
+          <div className="dashboard-stat-card">
+            <div className="dashboard-stat-content">
+              <div className="dashboard-stat-icon-container yellow">
+                <Clock className="dashboard-stat-icon" />
+              </div>
+              <div className="dashboard-stat-info">
+                <div className="dashboard-stat-label">Pending</div>
+                <div className="dashboard-stat-value">
+                  {loading ? '...' : petitions.filter(p => p.status === 'pending').length}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="dashboard-stat-card">
+            <div className="dashboard-stat-content">
+              <div className="dashboard-stat-icon-container green">
+                <CheckCircle className="dashboard-stat-icon" />
+              </div>
+              <div className="dashboard-stat-info">
+                <div className="dashboard-stat-label">Approved</div>
+                <div className="dashboard-stat-value">
+                  {loading ? '...' : petitions.filter(p => p.status === 'approved').length}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="dashboard-stat-card">
+            <div className="dashboard-stat-content">
+              <div className="dashboard-stat-icon-container red">
+                <XCircle className="dashboard-stat-icon" />
+              </div>
+              <div className="dashboard-stat-info">
+                <div className="dashboard-stat-label">Rejected</div>
+                <div className="dashboard-stat-value">
+                  {loading ? '...' : petitions.filter(p => p.status === 'rejected').length}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Petition Table */}
+        <div className="dashboard-table-container">
+          <div className="dashboard-table-card">
+            <div className="dashboard-table-header">
+              <div className="dashboard-table-title-container">
+                <h3 className="dashboard-table-title">Petitions</h3>
+                <div className="dashboard-table-actions">
+                  {/* Search Box */}
+                  <div className="dashboard-search-container">
+                    <div className="dashboard-search-icon-container">
+                      <Search className="dashboard-search-icon" />
+                    </div>
+                    <input
+                      type="text"
+                      className="dashboard-search-input"
+                      placeholder="Search petitions..."
+                      value={searchQuery}
+                      onChange={handleSearch}
+                    />
+                  </div>
+
+                  {/* Filter Buttons */}
+                  <div className="dashboard-filter-container">
+                    <Filter className="dashboard-filter-icon" />
+                    <span className="dashboard-filter-label">Filter:</span>
+                    <div className="dashboard-filter-buttons">
+                      <button
+                        onClick={() => handleFilterChange('all')}
+                        className={`dashboard-filter-button ${filter === 'all' ? 'active' : ''}`}
+                      >
+                        All
+                      </button>
+                      <button
+                        onClick={() => handleFilterChange('pending')}
+                        className={`dashboard-filter-button ${filter === 'pending' ? 'active pending' : ''}`}
+                      >
+                        Pending
+                      </button>
+                      <button
+                        onClick={() => handleFilterChange('approved')}
+                        className={`dashboard-filter-button ${filter === 'approved' ? 'active approved' : ''}`}
+                      >
+                        Approved
+                      </button>
+                      <button
+                        onClick={() => handleFilterChange('rejected')}
+                        className={`dashboard-filter-button ${filter === 'rejected' ? 'active rejected' : ''}`}
+                      >
+                        Rejected
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Loading, Empty, or Table Display */}
+            {loading ? (
+              <div className="dashboard-loading">
+                <div className="dashboard-spinner"></div>
+                <p className="dashboard-loading-text">Loading petitions...</p>
+              </div>
+            ) : filteredPetitions.length === 0 ? (
+              <div className="dashboard-empty">
+                <FileText className="dashboard-empty-icon" />
+                <h3 className="dashboard-empty-title">No petitions found</h3>
+                <p className="dashboard-empty-text">
+                  {searchQuery ? 'Try adjusting your search or filter.' : 'No petitions match the filter.'}
+                </p>
+              </div>
+            ) : (
+              <div className="dashboard-table-responsive">
+                <table className="dashboard-table">
+                  <thead className="dashboard-table-head">
+                    <tr>
+                      <th className="dashboard-table-header-cell">Petition ID</th>
+                      <th className="dashboard-table-header-cell">Petitioner</th>
+                      <th className="dashboard-table-header-cell">Type</th>
+                      <th className="dashboard-table-header-cell">Status</th>
+                      <th className="dashboard-table-header-cell">Date</th>
+                      <th className="dashboard-table-header-cell actions">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody className="dashboard-table-body">
+                    {filteredPetitions.map((petition) => (
+                      <tr key={petition.id} className="dashboard-table-row">
+                        <td className="dashboard-table-cell id">{petition.id}</td>
+                        <td className="dashboard-table-cell">{petition.petitioner}</td>
+                        <td className="dashboard-table-cell type">{petition.type}</td>
+                        <td className="dashboard-table-cell">
+                          <div className="dashboard-status">
+                            {getStatusIcon(petition.status)}
+                            <span className={getStatusClass(petition.status)}>
+                              {petition.status.charAt(0).toUpperCase() + petition.status.slice(1)}
+                            </span>
+                          </div>
+                        </td>
+                        <td className="dashboard-table-cell date">{petition.date}</td>
+                        <td className="dashboard-table-cell actions">
+                          <button className="dashboard-action-button view">View</button>
+                          {petition.status === 'pending' && (
+                            <>
+                              <button className="dashboard-action-button approve">Approve</button>
+                              <button className="dashboard-action-button reject">Reject</button>
+                            </>
+                          )}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+    </>
+  );
+};
+
+export default Dashboard;

@@ -1,0 +1,213 @@
+.status-page {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+  }
+  
+  .status-container {
+    width: 100%;
+    max-width: 28rem;
+    margin: 0 auto;
+  }
+  
+  .status-logo-container {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .status-logo {
+    height: 4rem;
+    width: 4rem;
+    border-radius: 9999px;
+    background-color: #4338ca;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .status-logo-icon {
+    height: 2rem;
+    width: 2rem;
+    color: white;
+  }
+  
+  .status-title {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 1.875rem;
+    font-weight: 800;
+    color: #111827;
+  }
+  
+  .status-subtitle {
+    margin-top: 0.5rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #6b7280;
+  }
+  
+  .status-card {
+    margin-top: 2rem;
+    background-color: white;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+  }
+  
+  .status-error {
+    margin-bottom: 1rem;
+    background-color: #fee2e2;
+    border-left: 4px solid #ef4444;
+    padding: 1rem;
+  }
+  
+  .status-error-text {
+    font-size: 0.875rem;
+    color: #b91c1c;
+  }
+  
+  .status-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .status-form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .status-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+  }
+  
+  .status-input {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    font-size: 0.875rem;
+    transition: all 0.2s;
+  }
+  
+  .status-input:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  }
+  
+  .status-input::placeholder {
+    color: #9ca3af;
+  }
+  
+  .status-input-container {
+    position: relative;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+  
+  .status-input-icon {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    padding-left: 0.75rem;
+    pointer-events: none;
+  }
+  
+  .status-icon {
+    height: 1.25rem;
+    width: 1.25rem;
+    color: #9ca3af;
+  }
+  
+  .status-input-with-icon {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 0.75rem 0.75rem 2.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    font-size: 0.875rem;
+    transition: all 0.2s;
+  }
+  
+  .status-input-with-icon:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  }
+  
+  .status-input-with-icon::placeholder {
+    color: #9ca3af;
+  }
+  
+  .status-help-text {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    color: #6b7280;
+  }
+  
+  .status-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .status-text-button {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #4338ca;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  
+  .status-text-button:hover {
+    color: #4f46e5;
+  }
+  
+  .status-button-container {
+    margin-top: 1rem;
+  }
+  
+  .status-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: white;
+    background-color: #4338ca;
+    transition: all 0.2s;
+  }
+  
+  .status-button:hover:not(.loading) {
+    background-color: #4f46e5;
+  }
+  
+  .status-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.5);
+  }
+  
+  .status-button.loading {
+    background-color: #6366f1;
+    cursor: not-allowed;
+  }
