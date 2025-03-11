@@ -8,15 +8,15 @@ import axios from 'axios';
 const PetitionPage = () => {
   // useState to store all form data in one object
   const [formData, setFormData] = useState({
-    petitioners_name: '', // Petitioner's name
-    aadhar: '',           // Aadhar number
-    emailid: '',          // Email address
-    phone: '',            // Phone number
-    address: '',          // Full address
-    taluk: '',            // Taluk
-    city: '',             // City
-    district: '',         // District
-    pincode: '',          // Pincode
+    petitioners_name: 'sri', // Petitioner's name
+    aadhar: '123',           // Aadhar number
+    emailid: 'hui',          // Email address
+    phone: '789',            // Phone number
+    address: 'kl',          // Full address
+    taluk: 'kk',            // Taluk
+    city: 'uu',             // City
+    district: 'hu',         // District
+    pincode: '789',          // Pincode
     file:''
   });
   const [isChecked,setChecked]=useState(false);
@@ -49,15 +49,24 @@ const PetitionPage = () => {
     for (let key in formData) {
         formDataObj.append(key, formData[key]);
     }
-    
-    axios.post("http://localhost:5000/backend/petition/",{"name":"value"}).then((res)=>{
-      console.log(res.data);
-    })
+    console.log("sri_Test");
+    // try{
+    //   axios.post("http://localhost:5000/backend/petition",{"name":"value"}).then((res)=>{
+    //     console.log(res.data);
+    //   })
+
+    // }catch(error){
+    //   console.log(error);
+    // }
 
     try {
-        const response = await axios.post("http://localhost:5000/backend/petition", formData, {
-            headers: { "Content-Type": "multipart/form-data" }
-        });
+      console.log(formData);
+        const response = await axios.post("http://localhost:5000/backend/petition/", formData, {
+        // const response = await axios.post("http://localhost:5000/", formData, {
+            // headers: { "Content-Type": "multipart/form-data" }
+            headers: { "Content-Type": "application/json" }
+        })
+        .catch(err=> console.log(err));
         alert("Petition submitted successfully: " + response.data.petition_number);
     } catch (error) {
         console.error("Error submitting petition:", error);

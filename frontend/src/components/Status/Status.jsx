@@ -14,7 +14,7 @@ const Status = () => {
   });
 
   // States to track form progress
-  const [otpSent] = useState(false);           // Tracks if OTP was sent
+  const [otpSent, setOtpSent] = useState(false);           // Tracks if OTP was sent
   const [verifying, setVerifying] = useState(false); // Shows loading state
   const [error, setError] = useState(null);    // Stores error messages
   const [step, setStep] = useState('details'); // Switches between details and otp forms

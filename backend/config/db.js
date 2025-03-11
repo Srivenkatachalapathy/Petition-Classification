@@ -16,4 +16,6 @@ conn.connect((err) => {
    console.log('Connected to the database!!!!!');
 });
 
-module.exports={conn};
+
+
+module.exports= conn;
