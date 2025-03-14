@@ -62,9 +62,9 @@ const PetitionPage = () => {
     try {
       console.log(formData);
         const response = await axios.post("http://localhost:5000/backend/petition/", formData, {
-        // const response = await axios.post("http://localhost:5000/", formData, {
-            // headers: { "Content-Type": "multipart/form-data" }
-            headers: { "Content-Type": "application/json" }
+
+            headers: { "Content-Type": "multipart/form-data" }
+            // headers: { "Content-Type": "application/json" }
         })
         .catch(err=> console.log(err));
         alert("Petition submitted successfully: " + response.data.petition_number);
