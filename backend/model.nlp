@@ -1,0 +1,5133 @@
+{
+  "settings": {
+    "languages": [
+      "en"
+    ],
+    "tag": "nlp",
+    "threshold": 0.5,
+    "autoLoad": true,
+    "autoSave": true,
+    "modelFileName": "model.nlp",
+    "executeActionsBeforeAnswers": false,
+    "calculateSentiment": true
+  },
+  "nluManager": {
+    "settings": {
+      "tag": "nlu-manager"
+    },
+    "locales": [
+      "en"
+    ],
+    "languageNames": {},
+    "domainManagers": {
+      "en": {
+        "settings": {
+          "locale": "en",
+          "trainByDomain": false,
+          "tag": "domain-manager-en",
+          "nluByDomain": {
+            "default": {
+              "className": "NeuralNlu",
+              "settings": {}
+            }
+          },
+          "useStemDict": true
+        },
+        "stemDict": {
+          "affect,encroach,farmland,illeg,livelihood,my,on": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "a,assist,boundari,disput,my,need,neighbor,properti,resolv,to,with": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "construct,govern,in,land,local,my,on,report,unauthor": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "by,encroach,land,local,on,report,resid,templ": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "contamin,farmland,industri,petit,regard,sourc,wast,water": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "area,disput,faster,in,land,mechan,need,resolut,rural": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "action,encroach,govern,illeg,immedi,land,on,request": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "case,court,for,land,request,resolv,set,special,up": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "estat,for,issu,real,regul,request,scam,stricter,with": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "better,for,need,prevent,regul,to,unplan,urban,zone": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "coloni,for,hous,need,of,regular,unauthor": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "against,compens,evict,forc,petit,proper,without": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "communiti,for,grant,indigen,land,petit,right,to": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "a,for,land,need,ownership,system,titl,to,track,transpar": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "agricultur,disput,for,intervent,land,legal,need,over,ownership": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "exploit,intervent,land,loophol,mafia,need,urgent": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "a,encroach,for,land,monitor,need,public,system,to,track": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "deforest,develop,due,illeg,land,petit,stop,to": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "appeal,digit,for,land,of,record,transpar": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "action,agricultur,commerci,convers,for,illeg,land,of,seek,use": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "better,busi,collect,for,from,in,local,need,revenu,transpar": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "amnesti,default,for,help,overdu,pay,petit,program,tax,to": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "busi,energi,for,incent,renew,request,tax": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "against,ancestr,collect,on,petit,properti,revenu,unfair": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "delay,demand,employe,for,govern,payment,prompt,releas,salari,to": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "better,for,infrastructur,need,onlin,payment,tax": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "applic,for,pension,scheme,the,under,welfar,widow": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "center,communiti,for,fund,mainten,program,request,social,under,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "a,aid,assist,devic,differently-,financi,for,person,purchas,seek,to": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "a,applic,enrol,government-provid,hous,in,scheme,to,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "file,for,process,request,return,simplifi,tax": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "audit,collect,for,fund,mismanag,of,request,tax": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "for,inconsist,properti,request,standard,taxat,valuat": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "area,in,properti,rate,reduc,request,rural,tax,to": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "agricultur,appeal,due,for,harvest,land,of,poor,tax,to,waiver": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "a,for,freelanc,need,polici,structur,taxat": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "and,assist,citizen,for,healthcar,need,pension,scheme,senior,under,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "afford,childcar,facil,for,mother,request,work": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "benefit,better,communiti,demand,employ,for,margin": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "and,facil,for,hygien,improv,in,petit,sanit,slum": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "benefit,better,for,matern,request,women,work": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "assist,financi,for,need,unemploy,youth": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "citizen,demand,elder,for,free,healthcar,servic": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "citizen,for,increas,pension,petit,senior": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "challeng,for,free,individu,physic,public,request,transport": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "appeal,area,center,for,in,more,rural,set,up,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "alloc,fund,increas,petit,social,to,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "better,for,health,mental,need,servic,support": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "appeal,better,for,homeless,hous,scheme,the": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "better,for,implement,of,request,scheme,social,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "assist,for,in,meal,midday,need,provid,school": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "demand,distribut,for,monitor,of,ration,shop,stricter": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "build,children,for,request,shelter,street": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "for,increas,petit,scheme,to,welfar,widow": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "for,group,low-incom,medicin,on,request,subsidi": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "for,free,in,petit,provid,rural,school,textbook": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "appeal,better,for,health,in,remot,servic,villag": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "better,demand,employe,for,govern,pension,retir": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "better,for,program,redevelop,request,slum,urban": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "area,educ,facil,improv,in,petit,to,underdevelop": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "approv,demand,for,reduc,scheme,time,wait,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "afford,clinic,establish,for,health,in,of,request,the,villag": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "develop,for,implement,need,program,skill,youth": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "appeal,better,famili,for,hous,low-incom,project": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "area,drink,for,in,petit,provid,rural,safe,water": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "for,improv,in,measur,request,sanit,school,to": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "area,employ,for,in,increas,need,opportun,rural": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "address,child,effect,issu,labor,petit,to": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "children,enhanc,for,nutrit,program,request,to": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "area,disast,flood-affect,for,improv,measur,relief,request,to": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "better,demand,for,in,infrastructur,region,road,rural": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "appeal,child,enforc,for,labor,law,of,stricter": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "drink,ensur,in,petit,safe,slum,suppli,to,urban,water": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "creat,for,in,job,more,opportun,region,request,tribal": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "at,better,ensur,for,need,night,of,polici,safeti,the,to,travel,women": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "educ,enhanc,in,of,primari,public,qualiti,request,school,to": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "a,demand,disput,faster,for,mechan,properti,resolut": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "appeal,connect,expand,in,internet,remot,to,villag": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "build,code,curb,for,inspect,petit,regular,to,violat": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "better,facil,flood-affect,for,in,region,request,sanit": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "appeal,disabl,for,job,more,opportun,peopl,with": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "for,industri,petit,pollut,regard,rule,stricter": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "accid,addit,for,light,prevent,request,street,to": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "agricultur,demand,farmer,for,provid,small,subsidi": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "for,in,need,program,public,safeti,system,transport,women’": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "anti-corrupt,enforc,for,law,of,petit,stricter": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "disast,for,manag,program,request,train": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "alloc,for,land,more,petit,polici,transpar": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "case,demand,faster,for,inherit,involv,of,properti,resolut": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "develop,for,need,program,skill,unemploy,youth": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "afford,famili,for,hous,initi,low-incom,petit,promot": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "demand,facil,for,healthcar,improv,in,public,slum,urban": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "area,better,for,in,manag,request,rural,system,wast": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "aid,appeal,farmer,financi,higher,provid,small-scal,to": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "case,disput,faster,for,labor,of,petit,resolut": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "action,against,counterfeit,for,good,in,local,market,need,stricter": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "educ,in,infrastructur,institut,modern,public,request,to": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "better,demand,disast,dure,emerg,for,natur,respons,system": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "appeal,clean,drink,focus,for,in,more,on,provid,school,water": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "alloc,appeal,communiti,for,fund,to,tribal,welfar": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "better,equip,for,govern,hospit,request,upgrad,with": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "area,children,for,in,more,petit,remot,school,tribal": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "address,area,electr,in,issu,request,rural,suppli,to": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "better,demand,for,implement,measur,of,road,safeti": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "against,environment,for,law,petit,pollut,stricter": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "appeal,condit,for,improv,sanit,to,work,worker": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "deliveri,ensur,of,ration,request,suppli,time,to": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "encroach,for,from,measur,park,petit,protect,public,to": {
+            "intent": "land_management",
+            "domain": "default"
+          },
+          "better,for,high-crim,in,light,need,neighborhood,street": {
+            "intent": "law_and_order",
+            "domain": "default"
+          },
+          "flood,high-risk,improv,in,request,system,to,warn,zone": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "appeal,for,more,program,rural,train,vocat,youth": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "effort,electrif,increas,petit,rural,to": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "effect,for,municip,of,park,public,request,revenu,tax,util": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "area,better,demand,facil,for,in,public,remot,transport": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "action,for,manag,on,petit,stricter,violat,wast": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "empow,entrepreneur,for,program,request,to,women": {
+            "intent": "welfare",
+            "domain": "default"
+          },
+          "appeal,e-govern,expand,for,in,region,remot,servic": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "demand,financi,for,industri,post-pandem,small-scal,support": {
+            "intent": "revenue",
+            "domain": "default"
+          },
+          "all-weath,area,construct,cyclone-pron,in,petit,road,to": {
+            "intent": "revenue",
+            "domain": "default"
+          }
+        },
+        "intentDict": {
+          "land_management": "default",
+          "revenue": "default",
+          "welfare": "default",
+          "law_and_order": "default"
+        },
+        "sentences": [
+          {
+            "domain": "default",
+            "utterance": "Illegal encroachment on my farmland affecting my livelihood.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need assistance to resolve a property boundary dispute with my neighbor.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Reporting unauthorized construction on government land in my locality.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Encroachment on temple land reported by local residents.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition regarding industrial waste contaminating farmland water sources.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Land disputes in rural areas need faster resolution mechanisms.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Illegal encroachment on government land requesting immediate action.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for setting up special courts for resolving land cases.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Issues with real estate scams request for stricter regulations.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for better zoning regulations to prevent unplanned urbanization.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for regularization of unauthorized housing colonies.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition against forced evictions without proper compensation.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for granting land rights to indigenous communities.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for a transparent system to track land title ownership.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Disputes over agricultural land ownership need for legal intervention.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Land mafias exploiting loopholes need urgent intervention.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for a public land monitoring system to track encroachments.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to stop deforestation due to illegal land development.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for digitization of land records for transparency.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Illegal conversion of agricultural land for commercial use seeking action.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for better transparency in revenue collection from local businesses.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for tax amnesty program to help defaulters pay overdue taxes.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for tax incentives for renewable energy businesses.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition against unfair revenue collection on ancestral property.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Delayed salary payments to government employees demand for prompt release.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for better online tax payment infrastructure.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Application for widow pension under the welfare scheme.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for community center maintenance funding under social welfare programs.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Seeking financial aid for a differently-abled person to purchase assistive devices.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Application to enroll in a government-provided housing welfare scheme.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for simplified tax return filing process.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Mismanagement of collected tax funds request for audit.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Inconsistent property valuation for taxation request for standardization.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to reduce property tax rates in rural areas.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for waiver of agricultural land tax due to poor harvest.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for a structured taxation policy for freelancers.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Assistance needed for senior citizen welfare under healthcare and pension schemes.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for affordable childcare facilities for working mothers.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for better employment benefits for marginalized communities.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for improving sanitation and hygiene facilities in slums.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for better maternity benefits for working women.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for financial assistance for unemployed youth.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for free healthcare services for elderly citizens.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for increasing pension for senior citizens.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for free public transport for physically challenged individuals.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for setting up more welfare centers in rural areas.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for better employment benefits for marginalized communities.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to increase social welfare funds allocation.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for better mental health support services.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for better housing schemes for the homeless.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for better implementation of social welfare schemes.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for assistance in providing midday meals in schools.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for stricter monitoring of ration shop distributions.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for building shelters for street children.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to increase welfare schemes for widows.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for subsidies on medicines for low-income groups.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for providing textbooks for free in rural schools.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for better health services in remote villages.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for better pensions for retired government employees.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for better urban slum redevelopment programs.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to improve education facilities in underdeveloped areas.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for reducing waiting times for welfare scheme approvals.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for the establishment of affordable health clinics in villages.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for implementing skill development programs for youth.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for better housing projects for low-income families.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for providing safe drinking water in rural areas.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for measures to improve sanitation in schools.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for increasing employment opportunities in rural areas.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to address child labor issues effectively.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to enhance nutrition programs for children.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to improve disaster relief measures for flood-affected areas.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for better road infrastructure in rural regions.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for stricter enforcement of child labor laws.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to ensure safe drinking water supply in urban slums.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for creating more job opportunities in tribal regions.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for better policies to ensure the safety of women traveling at night.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to enhance quality of primary education in public schools.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for a faster resolution mechanism for property disputes.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal to expand internet connectivity in remote villages.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for regular inspections to curb building code violations.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for better sanitation facilities in flood-affected regions.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for more job opportunities for people with disabilities.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for stricter rules regarding industrial pollution.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for additional street lighting to prevent accidents.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for providing agricultural subsidies for small farmers.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for women’s safety programs in public transport systems.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for stricter enforcement of anti-corruption laws.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for disaster management training programs.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for more transparent land allocation policies.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for faster resolution of cases involving property inheritance.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for skill development programs for unemployed youth.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for promoting affordable housing initiatives for low-income families.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for improved public healthcare facilities in urban slums.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for better waste management systems in rural areas.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal to provide higher financial aid to small-scale farmers.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for faster resolution of labor dispute cases.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for stricter action against counterfeit goods in local markets.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to modernize public infrastructure in educational institutions.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for better emergency response systems during natural disasters.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for more focus on providing clean drinking water in schools.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for allocating welfare funds to tribal communities.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for upgrading government hospitals with better equipment.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for more schools in remote areas for tribal children.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to address electricity supply issues in rural areas.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for better implementation of road safety measures.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for stricter laws against environmental pollution.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal to improve working conditions for sanitation workers.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to ensure timely delivery of ration supplies.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for measures to protect public parks from encroachment.",
+            "intent": "land_management"
+          },
+          {
+            "domain": "default",
+            "utterance": "Need for better street lighting in high-crime neighborhoods.",
+            "intent": "law_and_order"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request to improve flood warning systems in high-risk zones.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for more vocational training programs for rural youth.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to increase rural electrification efforts.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for effective utilization of municipal tax revenue for public parks.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for better public transport facilities in remote areas.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition for stricter action on waste management violations.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Request for programs to empower women entrepreneurs.",
+            "intent": "welfare"
+          },
+          {
+            "domain": "default",
+            "utterance": "Appeal for expanding e-governance services in remote regions.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Demand for financial support for small-scale industries post-pandemic.",
+            "intent": "revenue"
+          },
+          {
+            "domain": "default",
+            "utterance": "Petition to construct all-weather roads in cyclone-prone areas.",
+            "intent": "revenue"
+          }
+        ],
+        "domains": {
+          "master_domain": {
+            "settings": {
+              "locale": "en",
+              "tag": "nlu-en",
+              "keepStopwords": true,
+              "nonefeatureValue": 1,
+              "nonedeltaMultiplier": 1.2,
+              "spellCheck": false,
+              "spellCheckDistance": 1,
+              "filterZeros": true,
+              "log": true
+            },
+            "features": {
+              "illeg": 1,
+              "encroach": 1,
+              "on": 1,
+              "my": 1,
+              "farmland": 1,
+              "affect": 1,
+              "livelihood": 1,
+              "need": 1,
+              "assist": 1,
+              "to": 1,
+              "resolv": 1,
+              "a": 1,
+              "properti": 1,
+              "boundari": 1,
+              "disput": 1,
+              "with": 1,
+              "neighbor": 1,
+              "report": 1,
+              "unauthor": 1,
+              "construct": 1,
+              "govern": 1,
+              "land": 1,
+              "in": 1,
+              "local": 1,
+              "templ": 1,
+              "by": 1,
+              "resid": 1,
+              "petit": 1,
+              "regard": 1,
+              "industri": 1,
+              "wast": 1,
+              "contamin": 1,
+              "water": 1,
+              "sourc": 1,
+              "rural": 1,
+              "area": 1,
+              "faster": 1,
+              "resolut": 1,
+              "mechan": 1,
+              "request": 1,
+              "immedi": 1,
+              "action": 1,
+              "for": 1,
+              "set": 1,
+              "up": 1,
+              "special": 1,
+              "court": 1,
+              "case": 1,
+              "issu": 1,
+              "real": 1,
+              "estat": 1,
+              "scam": 1,
+              "stricter": 1,
+              "regul": 1,
+              "better": 1,
+              "zone": 1,
+              "prevent": 1,
+              "unplan": 1,
+              "urban": 1,
+              "regular": 1,
+              "of": 1,
+              "hous": 1,
+              "coloni": 1,
+              "against": 1,
+              "forc": 1,
+              "evict": 1,
+              "without": 1,
+              "proper": 1,
+              "compens": 1,
+              "grant": 1,
+              "right": 1,
+              "indigen": 1,
+              "communiti": 1,
+              "transpar": 1,
+              "system": 1,
+              "track": 1,
+              "titl": 1,
+              "ownership": 1,
+              "over": 1,
+              "agricultur": 1,
+              "legal": 1,
+              "intervent": 1,
+              "mafia": 1,
+              "exploit": 1,
+              "loophol": 1,
+              "urgent": 1,
+              "public": 1,
+              "monitor": 1,
+              "stop": 1,
+              "deforest": 1,
+              "due": 1,
+              "develop": 1,
+              "appeal": 1,
+              "digit": 1,
+              "record": 1,
+              "convers": 1,
+              "commerci": 1,
+              "use": 1,
+              "seek": 1,
+              "revenu": 1,
+              "collect": 1,
+              "from": 1,
+              "busi": 1,
+              "tax": 1,
+              "amnesti": 1,
+              "program": 1,
+              "help": 1,
+              "default": 1,
+              "pay": 1,
+              "overdu": 1,
+              "incent": 1,
+              "renew": 1,
+              "energi": 1,
+              "unfair": 1,
+              "ancestr": 1,
+              "delay": 1,
+              "salari": 1,
+              "payment": 1,
+              "employe": 1,
+              "demand": 1,
+              "prompt": 1,
+              "releas": 1,
+              "onlin": 1,
+              "infrastructur": 1,
+              "applic": 1,
+              "widow": 1,
+              "pension": 1,
+              "under": 1,
+              "the": 1,
+              "welfar": 1,
+              "scheme": 1,
+              "center": 1,
+              "mainten": 1,
+              "fund": 1,
+              "social": 1,
+              "financi": 1,
+              "aid": 1,
+              "differently-": 1,
+              "person": 1,
+              "purchas": 1,
+              "devic": 1,
+              "enrol": 1,
+              "government-provid": 1,
+              "simplifi": 1,
+              "return": 1,
+              "file": 1,
+              "process": 1,
+              "mismanag": 1,
+              "audit": 1,
+              "inconsist": 1,
+              "valuat": 1,
+              "taxat": 1,
+              "standard": 1,
+              "reduc": 1,
+              "rate": 1,
+              "waiver": 1,
+              "poor": 1,
+              "harvest": 1,
+              "structur": 1,
+              "polici": 1,
+              "freelanc": 1,
+              "senior": 1,
+              "citizen": 1,
+              "healthcar": 1,
+              "and": 1,
+              "afford": 1,
+              "childcar": 1,
+              "facil": 1,
+              "work": 1,
+              "mother": 1,
+              "employ": 1,
+              "benefit": 1,
+              "margin": 1,
+              "improv": 1,
+              "sanit": 1,
+              "hygien": 1,
+              "slum": 1,
+              "matern": 1,
+              "women": 1,
+              "unemploy": 1,
+              "youth": 1,
+              "free": 1,
+              "servic": 1,
+              "elder": 1,
+              "increas": 1,
+              "transport": 1,
+              "physic": 1,
+              "challeng": 1,
+              "individu": 1,
+              "more": 1,
+              "alloc": 1,
+              "mental": 1,
+              "health": 1,
+              "support": 1,
+              "homeless": 1,
+              "implement": 1,
+              "provid": 1,
+              "midday": 1,
+              "meal": 1,
+              "school": 1,
+              "ration": 1,
+              "shop": 1,
+              "distribut": 1,
+              "build": 1,
+              "shelter": 1,
+              "street": 1,
+              "children": 1,
+              "subsidi": 1,
+              "medicin": 1,
+              "low-incom": 1,
+              "group": 1,
+              "textbook": 1,
+              "remot": 1,
+              "villag": 1,
+              "retir": 1,
+              "redevelop": 1,
+              "educ": 1,
+              "underdevelop": 1,
+              "wait": 1,
+              "time": 1,
+              "approv": 1,
+              "establish": 1,
+              "clinic": 1,
+              "skill": 1,
+              "project": 1,
+              "famili": 1,
+              "safe": 1,
+              "drink": 1,
+              "measur": 1,
+              "opportun": 1,
+              "address": 1,
+              "child": 1,
+              "labor": 1,
+              "effect": 1,
+              "enhanc": 1,
+              "nutrit": 1,
+              "disast": 1,
+              "relief": 1,
+              "flood-affect": 1,
+              "road": 1,
+              "region": 1,
+              "enforc": 1,
+              "law": 1,
+              "ensur": 1,
+              "suppli": 1,
+              "creat": 1,
+              "job": 1,
+              "tribal": 1,
+              "safeti": 1,
+              "travel": 1,
+              "at": 1,
+              "night": 1,
+              "qualiti": 1,
+              "primari": 1,
+              "expand": 1,
+              "internet": 1,
+              "connect": 1,
+              "inspect": 1,
+              "curb": 1,
+              "code": 1,
+              "violat": 1,
+              "peopl": 1,
+              "disabl": 1,
+              "rule": 1,
+              "pollut": 1,
+              "addit": 1,
+              "light": 1,
+              "accid": 1,
+              "small": 1,
+              "farmer": 1,
+              "women’": 1,
+              "anti-corrupt": 1,
+              "manag": 1,
+              "train": 1,
+              "involv": 1,
+              "inherit": 1,
+              "promot": 1,
+              "initi": 1,
+              "higher": 1,
+              "small-scal": 1,
+              "counterfeit": 1,
+              "good": 1,
+              "market": 1,
+              "modern": 1,
+              "institut": 1,
+              "emerg": 1,
+              "respons": 1,
+              "dure": 1,
+              "natur": 1,
+              "focus": 1,
+              "clean": 1,
+              "upgrad": 1,
+              "hospit": 1,
+              "equip": 1,
+              "electr": 1,
+              "environment": 1,
+              "condit": 1,
+              "worker": 1,
+              "deliveri": 1,
+              "protect": 1,
+              "park": 1,
+              "high-crim": 1,
+              "neighborhood": 1,
+              "flood": 1,
+              "warn": 1,
+              "high-risk": 1,
+              "vocat": 1,
+              "electrif": 1,
+              "effort": 1,
+              "util": 1,
+              "municip": 1,
+              "empow": 1,
+              "entrepreneur": 1,
+              "e-govern": 1,
+              "post-pandem": 1,
+              "all-weath": 1,
+              "cyclone-pron": 1
+            },
+            "intents": {
+              "land_management": 1,
+              "revenue": 1,
+              "welfare": 1,
+              "law_and_order": 1
+            },
+            "intentFeatures": {
+              "land_management": {
+                "illeg": 1,
+                "encroach": 1,
+                "on": 1,
+                "my": 1,
+                "farmland": 1,
+                "affect": 1,
+                "livelihood": 1,
+                "need": 1,
+                "assist": 1,
+                "to": 1,
+                "resolv": 1,
+                "a": 1,
+                "properti": 1,
+                "boundari": 1,
+                "disput": 1,
+                "with": 1,
+                "neighbor": 1,
+                "report": 1,
+                "unauthor": 1,
+                "construct": 1,
+                "govern": 1,
+                "land": 1,
+                "in": 1,
+                "local": 1,
+                "templ": 1,
+                "by": 1,
+                "resid": 1,
+                "petit": 1,
+                "regard": 1,
+                "industri": 1,
+                "wast": 1,
+                "contamin": 1,
+                "water": 1,
+                "sourc": 1,
+                "rural": 1,
+                "area": 1,
+                "faster": 1,
+                "resolut": 1,
+                "mechan": 1,
+                "request": 1,
+                "immedi": 1,
+                "action": 1,
+                "for": 1,
+                "set": 1,
+                "up": 1,
+                "special": 1,
+                "court": 1,
+                "case": 1,
+                "issu": 1,
+                "real": 1,
+                "estat": 1,
+                "scam": 1,
+                "stricter": 1,
+                "regul": 1,
+                "better": 1,
+                "zone": 1,
+                "prevent": 1,
+                "unplan": 1,
+                "urban": 1,
+                "regular": 1,
+                "of": 1,
+                "hous": 1,
+                "coloni": 1,
+                "against": 1,
+                "forc": 1,
+                "evict": 1,
+                "without": 1,
+                "proper": 1,
+                "compens": 1,
+                "grant": 1,
+                "right": 1,
+                "indigen": 1,
+                "communiti": 1,
+                "transpar": 1,
+                "system": 1,
+                "track": 1,
+                "titl": 1,
+                "ownership": 1,
+                "over": 1,
+                "agricultur": 1,
+                "legal": 1,
+                "intervent": 1,
+                "mafia": 1,
+                "exploit": 1,
+                "loophol": 1,
+                "urgent": 1,
+                "public": 1,
+                "monitor": 1,
+                "stop": 1,
+                "deforest": 1,
+                "due": 1,
+                "develop": 1,
+                "appeal": 1,
+                "digit": 1,
+                "record": 1,
+                "convers": 1,
+                "commerci": 1,
+                "use": 1,
+                "seek": 1,
+                "demand": 1,
+                "more": 1,
+                "alloc": 1,
+                "polici": 1,
+                "involv": 1,
+                "inherit": 1,
+                "measur": 1,
+                "protect": 1,
+                "park": 1,
+                "from": 1
+              },
+              "revenue": {
+                "need": 1,
+                "for": 1,
+                "better": 1,
+                "transpar": 1,
+                "in": 1,
+                "revenu": 1,
+                "collect": 1,
+                "from": 1,
+                "local": 1,
+                "busi": 1,
+                "petit": 1,
+                "tax": 1,
+                "amnesti": 1,
+                "program": 1,
+                "to": 1,
+                "help": 1,
+                "default": 1,
+                "pay": 1,
+                "overdu": 1,
+                "request": 1,
+                "incent": 1,
+                "renew": 1,
+                "energi": 1,
+                "against": 1,
+                "unfair": 1,
+                "on": 1,
+                "ancestr": 1,
+                "properti": 1,
+                "delay": 1,
+                "salari": 1,
+                "payment": 1,
+                "govern": 1,
+                "employe": 1,
+                "demand": 1,
+                "prompt": 1,
+                "releas": 1,
+                "onlin": 1,
+                "infrastructur": 1,
+                "simplifi": 1,
+                "return": 1,
+                "file": 1,
+                "process": 1,
+                "mismanag": 1,
+                "of": 1,
+                "fund": 1,
+                "audit": 1,
+                "inconsist": 1,
+                "valuat": 1,
+                "taxat": 1,
+                "standard": 1,
+                "reduc": 1,
+                "rate": 1,
+                "rural": 1,
+                "area": 1,
+                "appeal": 1,
+                "waiver": 1,
+                "agricultur": 1,
+                "land": 1,
+                "due": 1,
+                "poor": 1,
+                "harvest": 1,
+                "a": 1,
+                "structur": 1,
+                "polici": 1,
+                "freelanc": 1,
+                "road": 1,
+                "region": 1,
+                "creat": 1,
+                "more": 1,
+                "job": 1,
+                "opportun": 1,
+                "tribal": 1,
+                "expand": 1,
+                "internet": 1,
+                "connect": 1,
+                "remot": 1,
+                "villag": 1,
+                "stricter": 1,
+                "rule": 1,
+                "regard": 1,
+                "industri": 1,
+                "pollut": 1,
+                "provid": 1,
+                "subsidi": 1,
+                "small": 1,
+                "farmer": 1,
+                "wast": 1,
+                "manag": 1,
+                "system": 1,
+                "higher": 1,
+                "financi": 1,
+                "aid": 1,
+                "small-scal": 1,
+                "address": 1,
+                "electr": 1,
+                "suppli": 1,
+                "issu": 1,
+                "ensur": 1,
+                "time": 1,
+                "deliveri": 1,
+                "ration": 1,
+                "increas": 1,
+                "electrif": 1,
+                "effort": 1,
+                "effect": 1,
+                "util": 1,
+                "municip": 1,
+                "public": 1,
+                "park": 1,
+                "action": 1,
+                "violat": 1,
+                "e-govern": 1,
+                "servic": 1,
+                "support": 1,
+                "post-pandem": 1,
+                "construct": 1,
+                "all-weath": 1,
+                "cyclone-pron": 1
+              },
+              "welfare": {
+                "applic": 1,
+                "for": 1,
+                "widow": 1,
+                "pension": 1,
+                "under": 1,
+                "the": 1,
+                "welfar": 1,
+                "scheme": 1,
+                "request": 1,
+                "communiti": 1,
+                "center": 1,
+                "mainten": 1,
+                "fund": 1,
+                "social": 1,
+                "program": 1,
+                "seek": 1,
+                "financi": 1,
+                "aid": 1,
+                "a": 1,
+                "differently-": 1,
+                "person": 1,
+                "to": 1,
+                "purchas": 1,
+                "assist": 1,
+                "devic": 1,
+                "enrol": 1,
+                "in": 1,
+                "government-provid": 1,
+                "hous": 1,
+                "need": 1,
+                "senior": 1,
+                "citizen": 1,
+                "healthcar": 1,
+                "and": 1,
+                "afford": 1,
+                "childcar": 1,
+                "facil": 1,
+                "work": 1,
+                "mother": 1,
+                "demand": 1,
+                "better": 1,
+                "employ": 1,
+                "benefit": 1,
+                "margin": 1,
+                "petit": 1,
+                "improv": 1,
+                "sanit": 1,
+                "hygien": 1,
+                "slum": 1,
+                "matern": 1,
+                "women": 1,
+                "unemploy": 1,
+                "youth": 1,
+                "free": 1,
+                "servic": 1,
+                "elder": 1,
+                "increas": 1,
+                "public": 1,
+                "transport": 1,
+                "physic": 1,
+                "challeng": 1,
+                "individu": 1,
+                "appeal": 1,
+                "set": 1,
+                "up": 1,
+                "more": 1,
+                "rural": 1,
+                "area": 1,
+                "alloc": 1,
+                "mental": 1,
+                "health": 1,
+                "support": 1,
+                "homeless": 1,
+                "implement": 1,
+                "of": 1,
+                "provid": 1,
+                "midday": 1,
+                "meal": 1,
+                "school": 1,
+                "stricter": 1,
+                "monitor": 1,
+                "ration": 1,
+                "shop": 1,
+                "distribut": 1,
+                "build": 1,
+                "shelter": 1,
+                "street": 1,
+                "children": 1,
+                "subsidi": 1,
+                "on": 1,
+                "medicin": 1,
+                "low-incom": 1,
+                "group": 1,
+                "textbook": 1,
+                "remot": 1,
+                "villag": 1,
+                "retir": 1,
+                "govern": 1,
+                "employe": 1,
+                "urban": 1,
+                "redevelop": 1,
+                "educ": 1,
+                "underdevelop": 1,
+                "reduc": 1,
+                "wait": 1,
+                "time": 1,
+                "approv": 1,
+                "establish": 1,
+                "clinic": 1,
+                "skill": 1,
+                "develop": 1,
+                "project": 1,
+                "famili": 1,
+                "safe": 1,
+                "drink": 1,
+                "water": 1,
+                "measur": 1,
+                "opportun": 1,
+                "address": 1,
+                "child": 1,
+                "labor": 1,
+                "issu": 1,
+                "effect": 1,
+                "enhanc": 1,
+                "nutrit": 1,
+                "disast": 1,
+                "relief": 1,
+                "flood-affect": 1,
+                "ensur": 1,
+                "suppli": 1,
+                "qualiti": 1,
+                "primari": 1,
+                "region": 1,
+                "job": 1,
+                "peopl": 1,
+                "with": 1,
+                "disabl": 1,
+                "manag": 1,
+                "train": 1,
+                "promot": 1,
+                "initi": 1,
+                "modern": 1,
+                "infrastructur": 1,
+                "institut": 1,
+                "focus": 1,
+                "clean": 1,
+                "tribal": 1,
+                "upgrad": 1,
+                "hospit": 1,
+                "equip": 1,
+                "condit": 1,
+                "worker": 1,
+                "flood": 1,
+                "warn": 1,
+                "system": 1,
+                "high-risk": 1,
+                "zone": 1,
+                "vocat": 1,
+                "empow": 1,
+                "entrepreneur": 1
+              },
+              "law_and_order": {
+                "appeal": 1,
+                "for": 1,
+                "stricter": 1,
+                "enforc": 1,
+                "of": 1,
+                "child": 1,
+                "labor": 1,
+                "law": 1,
+                "need": 1,
+                "better": 1,
+                "polici": 1,
+                "to": 1,
+                "ensur": 1,
+                "the": 1,
+                "safeti": 1,
+                "women": 1,
+                "travel": 1,
+                "at": 1,
+                "night": 1,
+                "petit": 1,
+                "regular": 1,
+                "inspect": 1,
+                "curb": 1,
+                "build": 1,
+                "code": 1,
+                "violat": 1,
+                "request": 1,
+                "addit": 1,
+                "street": 1,
+                "light": 1,
+                "prevent": 1,
+                "accid": 1,
+                "women’": 1,
+                "program": 1,
+                "in": 1,
+                "public": 1,
+                "transport": 1,
+                "system": 1,
+                "anti-corrupt": 1,
+                "faster": 1,
+                "resolut": 1,
+                "disput": 1,
+                "case": 1,
+                "action": 1,
+                "against": 1,
+                "counterfeit": 1,
+                "good": 1,
+                "local": 1,
+                "market": 1,
+                "demand": 1,
+                "emerg": 1,
+                "respons": 1,
+                "dure": 1,
+                "natur": 1,
+                "disast": 1,
+                "implement": 1,
+                "road": 1,
+                "measur": 1,
+                "environment": 1,
+                "pollut": 1,
+                "high-crim": 1,
+                "neighborhood": 1
+              }
+            },
+            "featuresToIntent": {
+              "illeg": [
+                "land_management"
+              ],
+              "encroach": [
+                "land_management"
+              ],
+              "on": [
+                "land_management",
+                "revenue",
+                "welfare"
+              ],
+              "my": [
+                "land_management"
+              ],
+              "farmland": [
+                "land_management"
+              ],
+              "affect": [
+                "land_management"
+              ],
+              "livelihood": [
+                "land_management"
+              ],
+              "need": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "assist": [
+                "land_management",
+                "welfare"
+              ],
+              "to": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "resolv": [
+                "land_management"
+              ],
+              "a": [
+                "land_management",
+                "revenue",
+                "welfare"
+              ],
+              "properti": [
+                "land_management",
+                "revenue"
+              ],
+              "boundari": [
+                "land_management"
+              ],
+              "disput": [
+                "land_management",
+                "law_and_order"
+              ],
+              "with": [
+                "land_management",
+                "welfare"
+              ],
+              "neighbor": [
+                "land_management"
+              ],
+              "report": [
+                "land_management"
+              ],
+              "unauthor": [
+                "land_management"
+              ],
+              "construct": [
+                "land_management",
+                "revenue"
+              ],
+              "govern": [
+                "land_management",
+                "revenue",
+                "welfare"
+              ],
+              "land": [
+                "land_management",
+                "revenue"
+              ],
+              "in": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "local": [
+                "land_management",
+                "revenue",
+                "law_and_order"
+              ],
+              "templ": [
+                "land_management"
+              ],
+              "by": [
+                "land_management"
+              ],
+              "resid": [
+                "land_management"
+              ],
+              "petit": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "regard": [
+                "land_management",
+                "revenue"
+              ],
+              "industri": [
+                "land_management",
+                "revenue"
+              ],
+              "wast": [
+                "land_management",
+                "revenue"
+              ],
+              "contamin": [
+                "land_management"
+              ],
+              "water": [
+                "land_management",
+                "welfare"
+              ],
+              "sourc": [
+                "land_management"
+              ],
+              "rural": [
+                "land_management",
+                "revenue",
+                "welfare"
+              ],
+              "area": [
+                "land_management",
+                "revenue",
+                "welfare"
+              ],
+              "faster": [
+                "land_management",
+                "law_and_order"
+              ],
+              "resolut": [
+                "land_management",
+                "law_and_order"
+              ],
+              "mechan": [
+                "land_management"
+              ],
+              "request": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "immedi": [
+                "land_management"
+              ],
+              "action": [
+                "land_management",
+                "revenue",
+                "law_and_order"
+              ],
+              "for": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "set": [
+                "land_management",
+                "welfare"
+              ],
+              "up": [
+                "land_management",
+                "welfare"
+              ],
+              "special": [
+                "land_management"
+              ],
+              "court": [
+                "land_management"
+              ],
+              "case": [
+                "land_management",
+                "law_and_order"
+              ],
+              "issu": [
+                "land_management",
+                "revenue",
+                "welfare"
+              ],
+              "real": [
+                "land_management"
+              ],
+              "estat": [
+                "land_management"
+              ],
+              "scam": [
+                "land_management"
+              ],
+              "stricter": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "regul": [
+                "land_management"
+              ],
+              "better": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "zone": [
+                "land_management",
+                "welfare"
+              ],
+              "prevent": [
+                "land_management",
+                "law_and_order"
+              ],
+              "unplan": [
+                "land_management"
+              ],
+              "urban": [
+                "land_management",
+                "welfare"
+              ],
+              "regular": [
+                "land_management",
+                "law_and_order"
+              ],
+              "of": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "hous": [
+                "land_management",
+                "welfare"
+              ],
+              "coloni": [
+                "land_management"
+              ],
+              "against": [
+                "land_management",
+                "revenue",
+                "law_and_order"
+              ],
+              "forc": [
+                "land_management"
+              ],
+              "evict": [
+                "land_management"
+              ],
+              "without": [
+                "land_management"
+              ],
+              "proper": [
+                "land_management"
+              ],
+              "compens": [
+                "land_management"
+              ],
+              "grant": [
+                "land_management"
+              ],
+              "right": [
+                "land_management"
+              ],
+              "indigen": [
+                "land_management"
+              ],
+              "communiti": [
+                "land_management",
+                "welfare"
+              ],
+              "transpar": [
+                "land_management",
+                "revenue"
+              ],
+              "system": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "track": [
+                "land_management"
+              ],
+              "titl": [
+                "land_management"
+              ],
+              "ownership": [
+                "land_management"
+              ],
+              "over": [
+                "land_management"
+              ],
+              "agricultur": [
+                "land_management",
+                "revenue"
+              ],
+              "legal": [
+                "land_management"
+              ],
+              "intervent": [
+                "land_management"
+              ],
+              "mafia": [
+                "land_management"
+              ],
+              "exploit": [
+                "land_management"
+              ],
+              "loophol": [
+                "land_management"
+              ],
+              "urgent": [
+                "land_management"
+              ],
+              "public": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "monitor": [
+                "land_management",
+                "welfare"
+              ],
+              "stop": [
+                "land_management"
+              ],
+              "deforest": [
+                "land_management"
+              ],
+              "due": [
+                "land_management",
+                "revenue"
+              ],
+              "develop": [
+                "land_management",
+                "welfare"
+              ],
+              "appeal": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "digit": [
+                "land_management"
+              ],
+              "record": [
+                "land_management"
+              ],
+              "convers": [
+                "land_management"
+              ],
+              "commerci": [
+                "land_management"
+              ],
+              "use": [
+                "land_management"
+              ],
+              "seek": [
+                "land_management",
+                "welfare"
+              ],
+              "demand": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "more": [
+                "land_management",
+                "revenue",
+                "welfare"
+              ],
+              "alloc": [
+                "land_management",
+                "welfare"
+              ],
+              "polici": [
+                "land_management",
+                "revenue",
+                "law_and_order"
+              ],
+              "involv": [
+                "land_management"
+              ],
+              "inherit": [
+                "land_management"
+              ],
+              "measur": [
+                "land_management",
+                "welfare",
+                "law_and_order"
+              ],
+              "protect": [
+                "land_management"
+              ],
+              "park": [
+                "land_management",
+                "revenue"
+              ],
+              "from": [
+                "land_management",
+                "revenue"
+              ],
+              "revenu": [
+                "revenue"
+              ],
+              "collect": [
+                "revenue"
+              ],
+              "busi": [
+                "revenue"
+              ],
+              "tax": [
+                "revenue"
+              ],
+              "amnesti": [
+                "revenue"
+              ],
+              "program": [
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "help": [
+                "revenue"
+              ],
+              "default": [
+                "revenue"
+              ],
+              "pay": [
+                "revenue"
+              ],
+              "overdu": [
+                "revenue"
+              ],
+              "incent": [
+                "revenue"
+              ],
+              "renew": [
+                "revenue"
+              ],
+              "energi": [
+                "revenue"
+              ],
+              "unfair": [
+                "revenue"
+              ],
+              "ancestr": [
+                "revenue"
+              ],
+              "delay": [
+                "revenue"
+              ],
+              "salari": [
+                "revenue"
+              ],
+              "payment": [
+                "revenue"
+              ],
+              "employe": [
+                "revenue",
+                "welfare"
+              ],
+              "prompt": [
+                "revenue"
+              ],
+              "releas": [
+                "revenue"
+              ],
+              "onlin": [
+                "revenue"
+              ],
+              "infrastructur": [
+                "revenue",
+                "welfare"
+              ],
+              "simplifi": [
+                "revenue"
+              ],
+              "return": [
+                "revenue"
+              ],
+              "file": [
+                "revenue"
+              ],
+              "process": [
+                "revenue"
+              ],
+              "mismanag": [
+                "revenue"
+              ],
+              "fund": [
+                "revenue",
+                "welfare"
+              ],
+              "audit": [
+                "revenue"
+              ],
+              "inconsist": [
+                "revenue"
+              ],
+              "valuat": [
+                "revenue"
+              ],
+              "taxat": [
+                "revenue"
+              ],
+              "standard": [
+                "revenue"
+              ],
+              "reduc": [
+                "revenue",
+                "welfare"
+              ],
+              "rate": [
+                "revenue"
+              ],
+              "waiver": [
+                "revenue"
+              ],
+              "poor": [
+                "revenue"
+              ],
+              "harvest": [
+                "revenue"
+              ],
+              "structur": [
+                "revenue"
+              ],
+              "freelanc": [
+                "revenue"
+              ],
+              "road": [
+                "revenue",
+                "law_and_order"
+              ],
+              "region": [
+                "revenue",
+                "welfare"
+              ],
+              "creat": [
+                "revenue"
+              ],
+              "job": [
+                "revenue",
+                "welfare"
+              ],
+              "opportun": [
+                "revenue",
+                "welfare"
+              ],
+              "tribal": [
+                "revenue",
+                "welfare"
+              ],
+              "expand": [
+                "revenue"
+              ],
+              "internet": [
+                "revenue"
+              ],
+              "connect": [
+                "revenue"
+              ],
+              "remot": [
+                "revenue",
+                "welfare"
+              ],
+              "villag": [
+                "revenue",
+                "welfare"
+              ],
+              "rule": [
+                "revenue"
+              ],
+              "pollut": [
+                "revenue",
+                "law_and_order"
+              ],
+              "provid": [
+                "revenue",
+                "welfare"
+              ],
+              "subsidi": [
+                "revenue",
+                "welfare"
+              ],
+              "small": [
+                "revenue"
+              ],
+              "farmer": [
+                "revenue"
+              ],
+              "manag": [
+                "revenue",
+                "welfare"
+              ],
+              "higher": [
+                "revenue"
+              ],
+              "financi": [
+                "revenue",
+                "welfare"
+              ],
+              "aid": [
+                "revenue",
+                "welfare"
+              ],
+              "small-scal": [
+                "revenue"
+              ],
+              "address": [
+                "revenue",
+                "welfare"
+              ],
+              "electr": [
+                "revenue"
+              ],
+              "suppli": [
+                "revenue",
+                "welfare"
+              ],
+              "ensur": [
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "time": [
+                "revenue",
+                "welfare"
+              ],
+              "deliveri": [
+                "revenue"
+              ],
+              "ration": [
+                "revenue",
+                "welfare"
+              ],
+              "increas": [
+                "revenue",
+                "welfare"
+              ],
+              "electrif": [
+                "revenue"
+              ],
+              "effort": [
+                "revenue"
+              ],
+              "effect": [
+                "revenue",
+                "welfare"
+              ],
+              "util": [
+                "revenue"
+              ],
+              "municip": [
+                "revenue"
+              ],
+              "violat": [
+                "revenue",
+                "law_and_order"
+              ],
+              "e-govern": [
+                "revenue"
+              ],
+              "servic": [
+                "revenue",
+                "welfare"
+              ],
+              "support": [
+                "revenue",
+                "welfare"
+              ],
+              "post-pandem": [
+                "revenue"
+              ],
+              "all-weath": [
+                "revenue"
+              ],
+              "cyclone-pron": [
+                "revenue"
+              ],
+              "applic": [
+                "welfare"
+              ],
+              "widow": [
+                "welfare"
+              ],
+              "pension": [
+                "welfare"
+              ],
+              "under": [
+                "welfare"
+              ],
+              "the": [
+                "welfare",
+                "law_and_order"
+              ],
+              "welfar": [
+                "welfare"
+              ],
+              "scheme": [
+                "welfare"
+              ],
+              "center": [
+                "welfare"
+              ],
+              "mainten": [
+                "welfare"
+              ],
+              "social": [
+                "welfare"
+              ],
+              "differently-": [
+                "welfare"
+              ],
+              "person": [
+                "welfare"
+              ],
+              "purchas": [
+                "welfare"
+              ],
+              "devic": [
+                "welfare"
+              ],
+              "enrol": [
+                "welfare"
+              ],
+              "government-provid": [
+                "welfare"
+              ],
+              "senior": [
+                "welfare"
+              ],
+              "citizen": [
+                "welfare"
+              ],
+              "healthcar": [
+                "welfare"
+              ],
+              "and": [
+                "welfare"
+              ],
+              "afford": [
+                "welfare"
+              ],
+              "childcar": [
+                "welfare"
+              ],
+              "facil": [
+                "welfare"
+              ],
+              "work": [
+                "welfare"
+              ],
+              "mother": [
+                "welfare"
+              ],
+              "employ": [
+                "welfare"
+              ],
+              "benefit": [
+                "welfare"
+              ],
+              "margin": [
+                "welfare"
+              ],
+              "improv": [
+                "welfare"
+              ],
+              "sanit": [
+                "welfare"
+              ],
+              "hygien": [
+                "welfare"
+              ],
+              "slum": [
+                "welfare"
+              ],
+              "matern": [
+                "welfare"
+              ],
+              "women": [
+                "welfare",
+                "law_and_order"
+              ],
+              "unemploy": [
+                "welfare"
+              ],
+              "youth": [
+                "welfare"
+              ],
+              "free": [
+                "welfare"
+              ],
+              "elder": [
+                "welfare"
+              ],
+              "transport": [
+                "welfare",
+                "law_and_order"
+              ],
+              "physic": [
+                "welfare"
+              ],
+              "challeng": [
+                "welfare"
+              ],
+              "individu": [
+                "welfare"
+              ],
+              "mental": [
+                "welfare"
+              ],
+              "health": [
+                "welfare"
+              ],
+              "homeless": [
+                "welfare"
+              ],
+              "implement": [
+                "welfare",
+                "law_and_order"
+              ],
+              "midday": [
+                "welfare"
+              ],
+              "meal": [
+                "welfare"
+              ],
+              "school": [
+                "welfare"
+              ],
+              "shop": [
+                "welfare"
+              ],
+              "distribut": [
+                "welfare"
+              ],
+              "build": [
+                "welfare",
+                "law_and_order"
+              ],
+              "shelter": [
+                "welfare"
+              ],
+              "street": [
+                "welfare",
+                "law_and_order"
+              ],
+              "children": [
+                "welfare"
+              ],
+              "medicin": [
+                "welfare"
+              ],
+              "low-incom": [
+                "welfare"
+              ],
+              "group": [
+                "welfare"
+              ],
+              "textbook": [
+                "welfare"
+              ],
+              "retir": [
+                "welfare"
+              ],
+              "redevelop": [
+                "welfare"
+              ],
+              "educ": [
+                "welfare"
+              ],
+              "underdevelop": [
+                "welfare"
+              ],
+              "wait": [
+                "welfare"
+              ],
+              "approv": [
+                "welfare"
+              ],
+              "establish": [
+                "welfare"
+              ],
+              "clinic": [
+                "welfare"
+              ],
+              "skill": [
+                "welfare"
+              ],
+              "project": [
+                "welfare"
+              ],
+              "famili": [
+                "welfare"
+              ],
+              "safe": [
+                "welfare"
+              ],
+              "drink": [
+                "welfare"
+              ],
+              "child": [
+                "welfare",
+                "law_and_order"
+              ],
+              "labor": [
+                "welfare",
+                "law_and_order"
+              ],
+              "enhanc": [
+                "welfare"
+              ],
+              "nutrit": [
+                "welfare"
+              ],
+              "disast": [
+                "welfare",
+                "law_and_order"
+              ],
+              "relief": [
+                "welfare"
+              ],
+              "flood-affect": [
+                "welfare"
+              ],
+              "qualiti": [
+                "welfare"
+              ],
+              "primari": [
+                "welfare"
+              ],
+              "peopl": [
+                "welfare"
+              ],
+              "disabl": [
+                "welfare"
+              ],
+              "train": [
+                "welfare"
+              ],
+              "promot": [
+                "welfare"
+              ],
+              "initi": [
+                "welfare"
+              ],
+              "modern": [
+                "welfare"
+              ],
+              "institut": [
+                "welfare"
+              ],
+              "focus": [
+                "welfare"
+              ],
+              "clean": [
+                "welfare"
+              ],
+              "upgrad": [
+                "welfare"
+              ],
+              "hospit": [
+                "welfare"
+              ],
+              "equip": [
+                "welfare"
+              ],
+              "condit": [
+                "welfare"
+              ],
+              "worker": [
+                "welfare"
+              ],
+              "flood": [
+                "welfare"
+              ],
+              "warn": [
+                "welfare"
+              ],
+              "high-risk": [
+                "welfare"
+              ],
+              "vocat": [
+                "welfare"
+              ],
+              "empow": [
+                "welfare"
+              ],
+              "entrepreneur": [
+                "welfare"
+              ],
+              "enforc": [
+                "law_and_order"
+              ],
+              "law": [
+                "law_and_order"
+              ],
+              "safeti": [
+                "law_and_order"
+              ],
+              "travel": [
+                "law_and_order"
+              ],
+              "at": [
+                "law_and_order"
+              ],
+              "night": [
+                "law_and_order"
+              ],
+              "inspect": [
+                "law_and_order"
+              ],
+              "curb": [
+                "law_and_order"
+              ],
+              "code": [
+                "law_and_order"
+              ],
+              "addit": [
+                "law_and_order"
+              ],
+              "light": [
+                "law_and_order"
+              ],
+              "accid": [
+                "law_and_order"
+              ],
+              "women’": [
+                "law_and_order"
+              ],
+              "anti-corrupt": [
+                "law_and_order"
+              ],
+              "counterfeit": [
+                "law_and_order"
+              ],
+              "good": [
+                "law_and_order"
+              ],
+              "market": [
+                "law_and_order"
+              ],
+              "emerg": [
+                "law_and_order"
+              ],
+              "respons": [
+                "law_and_order"
+              ],
+              "dure": [
+                "law_and_order"
+              ],
+              "natur": [
+                "law_and_order"
+              ],
+              "environment": [
+                "law_and_order"
+              ],
+              "high-crim": [
+                "law_and_order"
+              ],
+              "neighborhood": [
+                "law_and_order"
+              ]
+            },
+            "neuralNetwork": {
+              "settings": {
+                "locale": "en",
+                "tag": "nlu-en",
+                "keepStopwords": true,
+                "nonefeatureValue": 1,
+                "nonedeltaMultiplier": 1.2,
+                "spellCheck": false,
+                "spellCheckDistance": 1,
+                "filterZeros": true,
+                "log": true
+              },
+              "features": [
+                "illeg",
+                "encroach",
+                "on",
+                "my",
+                "farmland",
+                "affect",
+                "livelihood",
+                "need",
+                "assist",
+                "to",
+                "resolv",
+                "a",
+                "properti",
+                "boundari",
+                "disput",
+                "with",
+                "neighbor",
+                "report",
+                "unauthor",
+                "construct",
+                "govern",
+                "land",
+                "in",
+                "local",
+                "templ",
+                "by",
+                "resid",
+                "petit",
+                "regard",
+                "industri",
+                "wast",
+                "contamin",
+                "water",
+                "sourc",
+                "rural",
+                "area",
+                "faster",
+                "resolut",
+                "mechan",
+                "request",
+                "immedi",
+                "action",
+                "for",
+                "set",
+                "up",
+                "special",
+                "court",
+                "case",
+                "issu",
+                "real",
+                "estat",
+                "scam",
+                "stricter",
+                "regul",
+                "better",
+                "zone",
+                "prevent",
+                "unplan",
+                "urban",
+                "regular",
+                "of",
+                "hous",
+                "coloni",
+                "against",
+                "forc",
+                "evict",
+                "without",
+                "proper",
+                "compens",
+                "grant",
+                "right",
+                "indigen",
+                "communiti",
+                "transpar",
+                "system",
+                "track",
+                "titl",
+                "ownership",
+                "over",
+                "agricultur",
+                "legal",
+                "intervent",
+                "mafia",
+                "exploit",
+                "loophol",
+                "urgent",
+                "public",
+                "monitor",
+                "stop",
+                "deforest",
+                "due",
+                "develop",
+                "appeal",
+                "digit",
+                "record",
+                "convers",
+                "commerci",
+                "use",
+                "seek",
+                "revenu",
+                "collect",
+                "from",
+                "busi",
+                "tax",
+                "amnesti",
+                "program",
+                "help",
+                "default",
+                "pay",
+                "overdu",
+                "incent",
+                "renew",
+                "energi",
+                "unfair",
+                "ancestr",
+                "delay",
+                "salari",
+                "payment",
+                "employe",
+                "demand",
+                "prompt",
+                "releas",
+                "onlin",
+                "infrastructur",
+                "applic",
+                "widow",
+                "pension",
+                "under",
+                "the",
+                "welfar",
+                "scheme",
+                "center",
+                "mainten",
+                "fund",
+                "social",
+                "financi",
+                "aid",
+                "differently-",
+                "person",
+                "purchas",
+                "devic",
+                "enrol",
+                "government-provid",
+                "simplifi",
+                "return",
+                "file",
+                "process",
+                "mismanag",
+                "audit",
+                "inconsist",
+                "valuat",
+                "taxat",
+                "standard",
+                "reduc",
+                "rate",
+                "waiver",
+                "poor",
+                "harvest",
+                "structur",
+                "polici",
+                "freelanc",
+                "senior",
+                "citizen",
+                "healthcar",
+                "and",
+                "afford",
+                "childcar",
+                "facil",
+                "work",
+                "mother",
+                "employ",
+                "benefit",
+                "margin",
+                "improv",
+                "sanit",
+                "hygien",
+                "slum",
+                "matern",
+                "women",
+                "unemploy",
+                "youth",
+                "free",
+                "servic",
+                "elder",
+                "increas",
+                "transport",
+                "physic",
+                "challeng",
+                "individu",
+                "more",
+                "alloc",
+                "mental",
+                "health",
+                "support",
+                "homeless",
+                "implement",
+                "provid",
+                "midday",
+                "meal",
+                "school",
+                "ration",
+                "shop",
+                "distribut",
+                "build",
+                "shelter",
+                "street",
+                "children",
+                "subsidi",
+                "medicin",
+                "low-incom",
+                "group",
+                "textbook",
+                "remot",
+                "villag",
+                "retir",
+                "redevelop",
+                "educ",
+                "underdevelop",
+                "wait",
+                "time",
+                "approv",
+                "establish",
+                "clinic",
+                "skill",
+                "project",
+                "famili",
+                "safe",
+                "drink",
+                "measur",
+                "opportun",
+                "address",
+                "child",
+                "labor",
+                "effect",
+                "enhanc",
+                "nutrit",
+                "disast",
+                "relief",
+                "flood-affect",
+                "road",
+                "region",
+                "enforc",
+                "law",
+                "ensur",
+                "suppli",
+                "creat",
+                "job",
+                "tribal",
+                "safeti",
+                "travel",
+                "at",
+                "night",
+                "qualiti",
+                "primari",
+                "expand",
+                "internet",
+                "connect",
+                "inspect",
+                "curb",
+                "code",
+                "violat",
+                "peopl",
+                "disabl",
+                "rule",
+                "pollut",
+                "addit",
+                "light",
+                "accid",
+                "small",
+                "farmer",
+                "women’",
+                "anti-corrupt",
+                "manag",
+                "train",
+                "involv",
+                "inherit",
+                "promot",
+                "initi",
+                "higher",
+                "small-scal",
+                "counterfeit",
+                "good",
+                "market",
+                "modern",
+                "institut",
+                "emerg",
+                "respons",
+                "dure",
+                "natur",
+                "focus",
+                "clean",
+                "upgrad",
+                "hospit",
+                "equip",
+                "electr",
+                "environment",
+                "condit",
+                "worker",
+                "deliveri",
+                "protect",
+                "park",
+                "high-crim",
+                "neighborhood",
+                "flood",
+                "warn",
+                "high-risk",
+                "vocat",
+                "electrif",
+                "effort",
+                "util",
+                "municip",
+                "empow",
+                "entrepreneur",
+                "e-govern",
+                "post-pandem",
+                "all-weath",
+                "cyclone-pron"
+              ],
+              "intents": [
+                "land_management",
+                "revenue",
+                "welfare",
+                "law_and_order"
+              ],
+              "perceptrons": [
+                [
+                  2.660081148147583,
+                  3.3084166049957275,
+                  -0.36515095829963684,
+                  2.372835874557495,
+                  3.1302669048309326,
+                  0.8484429717063904,
+                  0.8484429717063904,
+                  1.5694586038589478,
+                  -1.0832457542419434,
+                  -0.2174457311630249,
+                  1.8235340118408203,
+                  1.104274034500122,
+                  3.6881444454193115,
+                  0.5680720210075378,
+                  0.570735514163971,
+                  1.839680790901184,
+                  0.5680720210075378,
+                  1.150062918663025,
+                  4.0965962409973145,
+                  0.9493806958198547,
+                  -0.3870713412761688,
+                  8.631645202636719,
+                  -3.142301082611084,
+                  -0.5024871230125427,
+                  0.19358482956886292,
+                  0.19358482956886292,
+                  0.19358482956886292,
+                  0.12779340147972107,
+                  1.1010326147079468,
+                  0.8493688702583313,
+                  1.440665602684021,
+                  2.281850814819336,
+                  1.5912010669708252,
+                  2.281850814819336,
+                  -0.9311555624008179,
+                  -0.8051272034645081,
+                  1.7767632007598877,
+                  1.7767632007598877,
+                  3.358093738555908,
+                  -1.1044155359268188,
+                  0.10733272135257721,
+                  -0.047613248229026794,
+                  -1.2422325611114502,
+                  1.2547509670257568,
+                  1.2547509670257568,
+                  1.2554811239242554,
+                  1.2554811239242554,
+                  -0.3258184790611267,
+                  1.8158365488052368,
+                  2.3810935020446777,
+                  2.3810935020446777,
+                  2.3810935020446777,
+                  -0.7497188448905945,
+                  5.101531505584717,
+                  -2.048018455505371,
+                  2.572413682937622,
+                  2.3157052993774414,
+                  2.720431089401245,
+                  2.032297134399414,
+                  2.571847915649414,
+                  0.4174022972583771,
+                  2.2499735355377197,
+                  3.1401009559631348,
+                  0.7139894962310791,
+                  2.392117500305176,
+                  2.392117500305176,
+                  2.392117500305176,
+                  2.392117500305176,
+                  2.392117500305176,
+                  1.6388511657714844,
+                  1.6388511657714844,
+                  1.6388511657714844,
+                  0.5861833095550537,
+                  2.5138680934906006,
+                  -0.6261534690856934,
+                  -0.2838798761367798,
+                  0.3273591995239258,
+                  1.025944709777832,
+                  0.6986419558525085,
+                  -0.22900816798210144,
+                  0.6986419558525085,
+                  1.0792971849441528,
+                  0.3807118833065033,
+                  0.3807118833065033,
+                  0.3807118833065033,
+                  0.3807118833065033,
+                  1.7669392824172974,
+                  -1.2073134183883667,
+                  0.8576017022132874,
+                  0.8576017022132874,
+                  -0.6295011043548584,
+                  0.5154404640197754,
+                  -0.7375069260597229,
+                  1.6098570823669434,
+                  1.6098570823669434,
+                  0.8467825651168823,
+                  0.8467825651168823,
+                  0.8467825651168823,
+                  0.07275732606649399,
+                  -2.481799602508545,
+                  -2.504075288772583,
+                  1.4551035165786743,
+                  -1.6631290912628174,
+                  -4.079951286315918,
+                  -0.6877367496490479,
+                  -1.613603115081787,
+                  -0.6877367496490479,
+                  -0.6877367496490479,
+                  -0.6877367496490479,
+                  -0.6877367496490479,
+                  -0.4098781645298004,
+                  -0.4098781645298004,
+                  -0.4098781645298004,
+                  -1.178199291229248,
+                  -1.178199291229248,
+                  -0.8209148049354553,
+                  -0.8209148049354553,
+                  -1.5300394296646118,
+                  -0.8209148049354553,
+                  1.7678837776184082,
+                  -0.8209148049354553,
+                  -0.8209148049354553,
+                  -0.49750781059265137,
+                  -0.49750781059265137,
+                  -0.6183717846870422,
+                  -0.2152653932571411,
+                  -0.5784658789634705,
+                  -0.7866345047950745,
+                  -0.5379924178123474,
+                  -1.6389340162277222,
+                  -0.8392713069915771,
+                  -0.2788081765174866,
+                  -0.24557404220104218,
+                  -0.7292953729629517,
+                  -0.7243759632110596,
+                  -1.640091061592102,
+                  -0.6286195516586304,
+                  -0.5947203636169434,
+                  -0.5947203636169434,
+                  -0.5947203636169434,
+                  -0.5947203636169434,
+                  -0.29272109270095825,
+                  -0.29272109270095825,
+                  -0.17163923382759094,
+                  -0.17163923382759094,
+                  -0.17163923382759094,
+                  -0.17163923382759094,
+                  -0.002212999854236841,
+                  -0.002212999854236841,
+                  -0.8541034460067749,
+                  -0.8541034460067749,
+                  -2.2486050128936768,
+                  -0.8541034460067749,
+                  -0.2536031901836395,
+                  -0.2536031901836395,
+                  -1.30880606174469,
+                  -1.30880606174469,
+                  -1.30880606174469,
+                  -1.1779054403305054,
+                  0.234898179769516,
+                  -1.1779054403305054,
+                  -0.26013079285621643,
+                  -0.5666787028312683,
+                  -0.6997723579406738,
+                  -0.19654200971126556,
+                  -0.7499107122421265,
+                  -0.22450487315654755,
+                  -0.7204985618591309,
+                  -0.3578657805919647,
+                  -0.22450487315654755,
+                  -0.6605270504951477,
+                  -0.7448422908782959,
+                  -0.6411318182945251,
+                  -0.5693483352661133,
+                  -0.038762953132390976,
+                  -0.038762953132390976,
+                  -0.7603986263275146,
+                  -0.0730978399515152,
+                  -0.31967025995254517,
+                  -0.6605687737464905,
+                  -0.8967205286026001,
+                  -0.44243496656417847,
+                  -0.6858741044998169,
+                  -0.25297462940216064,
+                  -0.7719401717185974,
+                  -0.12226209789514542,
+                  -0.12226209789514542,
+                  -0.12226209789514542,
+                  -0.12226209789514542,
+                  1.046217918395996,
+                  1.4918111562728882,
+                  -0.34990251064300537,
+                  -0.34990251064300537,
+                  -0.7011212706565857,
+                  0,
+                  -0.8718375563621521,
+                  -0.5995882749557495,
+                  -0.04683917760848999,
+                  -0.04683917760848999,
+                  -0.2634967863559723,
+                  -0.6318761706352234,
+                  -0.5101507306098938,
+                  -0.5101507306098938,
+                  -0.5626831650733948,
+                  -0.0697484165430069,
+                  -0.4353879392147064,
+                  -0.0697484165430069,
+                  -0.5907195210456848,
+                  -0.23770862817764282,
+                  -0.7548108696937561,
+                  -0.23770862817764282,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.14253762364387512,
+                  -0.0742308497428894,
+                  0,
+                  -0.07571113109588623,
+                  0,
+                  0,
+                  0,
+                  -0.29803845286369324,
+                  0,
+                  -0.4512092173099518,
+                  -0.4648660123348236,
+                  -0.6309347152709961,
+                  2.0641140937805176,
+                  -0.6574670076370239,
+                  -0.4560369551181793,
+                  -0.4361068606376648,
+                  -4.5923380851745605,
+                  -0.4361068606376648,
+                  -0.031191349029541016,
+                  0,
+                  -0.011420224793255329,
+                  0,
+                  0,
+                  -0.6893631219863892,
+                  0,
+                  -0.3123432397842407,
+                  -0.3123432397842407,
+                  -0.8353198766708374,
+                  -0.5646656155586243,
+                  0,
+                  -0.6380717158317566,
+                  0,
+                  -0.9499576091766357,
+                  -0.22419875860214233,
+                  -0.22419875860214233,
+                  -0.22419875860214233,
+                  -0.031191349029541016,
+                  -0.031191349029541016,
+                  0,
+                  0,
+                  0,
+                  -0.4648090898990631,
+                  -0.4648090898990631,
+                  -0.4648090898990631,
+                  -1.1284892559051514,
+                  -0.6380717158317566,
+                  -0.6380717158317566,
+                  -1.0905975103378296,
+                  -1.0905975103378296,
+                  -0.33888131380081177,
+                  -0.33888131380081177,
+                  -0.33888131380081177,
+                  -0.2872812747955322,
+                  -0.30181246995925903,
+                  0,
+                  -0.3123432397842407,
+                  -0.736015796661377,
+                  0,
+                  2.472661018371582,
+                  2.472661018371582,
+                  -0.4512092173099518,
+                  -0.4512092173099518,
+                  -0.007265584543347359,
+                  -0.26574957370758057,
+                  -0.23495501279830933,
+                  -0.23495501279830933,
+                  -0.23495501279830933,
+                  0,
+                  0,
+                  -0.011420224793255329,
+                  -0.011420224793255329,
+                  -0.011420224793255329,
+                  -0.011420224793255329,
+                  -0.12108844518661499,
+                  -0.12108844518661499,
+                  -0.36983761191368103,
+                  -0.36983761191368103,
+                  -0.36983761191368103,
+                  -0.008848103694617748,
+                  0,
+                  0,
+                  0,
+                  -0.07571113109588623,
+                  2.770400285720825,
+                  2.770400285720825,
+                  0,
+                  0,
+                  -0.08013072609901428,
+                  -0.08013072609901428,
+                  -0.08013072609901428,
+                  0,
+                  -0.2239914983510971,
+                  -0.2239914983510971,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.25121864676475525,
+                  -0.003500474151223898,
+                  -0.003500474151223898,
+                  1.4823992051875163
+                ],
+                [
+                  -1.1303555965423584,
+                  -1.351122260093689,
+                  0.7205603122711182,
+                  -1.0458029508590698,
+                  -2.5264334678649902,
+                  -0.15724535286426544,
+                  -0.15724535286426544,
+                  -0.603295087814331,
+                  -2.6185309886932373,
+                  2.421173572540283,
+                  -0.4385376572608948,
+                  0.8146123290061951,
+                  1.160801649093628,
+                  -0.23071898519992828,
+                  -1.1619609594345093,
+                  -1.8824833631515503,
+                  -0.23071898519992828,
+                  -0.5226889252662659,
+                  -0.43518882989883423,
+                  1.9537127017974854,
+                  -0.2190614640712738,
+                  -2.872112512588501,
+                  0.23251722753047943,
+                  0.5111744999885559,
+                  -0.0828137993812561,
+                  -0.0828137993812561,
+                  -0.0828137993812561,
+                  0.7691336274147034,
+                  1.698909044265747,
+                  4.017852783203125,
+                  3.8269145488739014,
+                  -2.2119431495666504,
+                  -4.11257791519165,
+                  -2.2119431495666504,
+                  2.7493486404418945,
+                  0.5360484719276428,
+                  -1.329433560371399,
+                  -1.329433560371399,
+                  -0.531974196434021,
+                  1.6655298471450806,
+                  -0.2576199471950531,
+                  1.3405874967575073,
+                  -0.6886001825332642,
+                  -1.1411525011062622,
+                  -1.1411525011062622,
+                  -0.09245918691158295,
+                  -0.09245918691158295,
+                  -0.8327100276947021,
+                  -0.2793639302253723,
+                  -0.5247437357902527,
+                  -0.5247437357902527,
+                  -0.5247437357902527,
+                  1.2872945070266724,
+                  -0.9496862888336182,
+                  -0.40080803632736206,
+                  -1.302951455116272,
+                  -1.0666357278823853,
+                  -0.2804144620895386,
+                  -0.9651339054107666,
+                  -0.9927493929862976,
+                  -0.14515915513038635,
+                  -0.6827895641326904,
+                  -0.02448042668402195,
+                  -1.2811288833618164,
+                  -0.41697439551353455,
+                  -0.41697439551353455,
+                  -0.41697439551353455,
+                  -0.41697439551353455,
+                  -0.41697439551353455,
+                  -0.2813397943973541,
+                  -0.2813397943973541,
+                  -0.2813397943973541,
+                  -1.9645617008209229,
+                  0.9236356616020203,
+                  1.0245907306671143,
+                  -0.5894333124160767,
+                  -0.5894333124160767,
+                  -0.5894333124160767,
+                  0,
+                  3.7242207527160645,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.1764049530029297,
+                  -1.5688581466674805,
+                  -0.33713725209236145,
+                  -0.33713725209236145,
+                  0.4723830819129944,
+                  -0.46656936407089233,
+                  0.8106926679611206,
+                  -0.1780029684305191,
+                  -0.1780029684305191,
+                  -0.06897566467523575,
+                  -0.06897566467523575,
+                  -0.06897566467523575,
+                  -0.9365761876106262,
+                  4.838883399963379,
+                  4.294560432434082,
+                  1.552747130393982,
+                  2.87546706199646,
+                  7.250888824462891,
+                  1.268491506576538,
+                  -2.559915542602539,
+                  1.268491506576538,
+                  1.268491506576538,
+                  1.268491506576538,
+                  1.268491506576538,
+                  0.8119304776191711,
+                  0.8119304776191711,
+                  0.8119304776191711,
+                  1.515939712524414,
+                  1.515939712524414,
+                  1.4687244892120361,
+                  1.4687244892120361,
+                  3.7239325046539307,
+                  0.9299808740615845,
+                  1.4943499565124512,
+                  1.4687244892120361,
+                  1.4687244892120361,
+                  2.2547168731689453,
+                  1.9931951761245728,
+                  -0.6410990357398987,
+                  -0.5379920601844788,
+                  -2.033752202987671,
+                  -1.0402255058288574,
+                  -1.1083916425704956,
+                  -3.5461318492889404,
+                  -1.6525737047195435,
+                  -1.4623072147369385,
+                  -0.256439208984375,
+                  -0.27175039052963257,
+                  -0.7987695336341858,
+                  1.6720011234283447,
+                  -0.031367961317300797,
+                  -0.7848911285400391,
+                  -0.7848911285400391,
+                  -0.7848911285400391,
+                  -0.7848911285400391,
+                  -0.2044788897037506,
+                  -0.2044788897037506,
+                  1.3272091150283813,
+                  1.3272091150283813,
+                  1.3272091150283813,
+                  1.3272091150283813,
+                  0.7148668169975281,
+                  0.7148668169975281,
+                  2.0632336139678955,
+                  2.0632336139678955,
+                  5.206591606140137,
+                  2.0632336139678955,
+                  -1.239842176437378,
+                  -1.239842176437378,
+                  0.8533671498298645,
+                  0.8533671498298645,
+                  0.8533671498298645,
+                  3.1431918144226074,
+                  2.5183775424957275,
+                  3.1431918144226074,
+                  -0.9815065860748291,
+                  -1.697401523590088,
+                  -0.9919936656951904,
+                  -0.9504103660583496,
+                  -0.9970393180847168,
+                  -0.6994875073432922,
+                  -3.490218162536621,
+                  -1.8468858003616333,
+                  -0.6994875073432922,
+                  -3.3732776641845703,
+                  -1.7387335300445557,
+                  -0.8356316685676575,
+                  -2.1065866947174072,
+                  -2.2224338054656982,
+                  -0.5163149237632751,
+                  -1.3158267736434937,
+                  -0.6666721701622009,
+                  -1.8712800741195679,
+                  -0.5484446287155151,
+                  -0.9206352233886719,
+                  -2.470073938369751,
+                  -0.6981057524681091,
+                  -0.52689129114151,
+                  0.2874355614185333,
+                  -1.0231045484542847,
+                  -0.4372847080230713,
+                  -0.4372847080230713,
+                  -0.4372847080230713,
+                  -0.6658089756965637,
+                  -0.7857446074485779,
+                  -0.6159006953239441,
+                  -2.3650219440460205,
+                  1.5622642040252686,
+                  -0.27285677194595337,
+                  -1.0566743612289429,
+                  0.8825415372848511,
+                  -0.16871973872184753,
+                  -0.16871973872184753,
+                  -3.1203982830047607,
+                  0.42022767663002014,
+                  -1.5688581466674805,
+                  -1.5688581466674805,
+                  -1.413375735282898,
+                  -0.4133080542087555,
+                  -1.1572868824005127,
+                  -1.535203218460083,
+                  1.3863860368728638,
+                  -1.4861177206039429,
+                  -1.5891752243041992,
+                  -1.4861177206039429,
+                  -1.2194344997406006,
+                  1.6615222692489624,
+                  0.23601467907428741,
+                  -0.49895599484443665,
+                  -0.038237038999795914,
+                  -1.9810352325439453,
+                  -0.13711713254451752,
+                  0,
+                  2.09641432762146,
+                  0,
+                  -0.004108337685465813,
+                  -0.004108337685465813,
+                  -0.08428280055522919,
+                  0,
+                  -0.05155562609434128,
+                  -1.2921128273010254,
+                  -1.8717211484909058,
+                  -1.6015807390213013,
+                  0.11052165925502777,
+                  0.3850780725479126,
+                  -1.806967854499817,
+                  -2.008206367492676,
+                  -0.4768352210521698,
+                  -0.5622952580451965,
+                  -0.31529515981674194,
+                  -2.058640241622925,
+                  -0.020507194101810455,
+                  -1.2842673063278198,
+                  2.7344753742218018,
+                  5.430662631988525,
+                  -0.5912348628044128,
+                  -2.056474208831787,
+                  1.2760558128356934,
+                  3.7048275470733643,
+                  2.9408957958221436,
+                  2.442492723464966,
+                  2.0639851093292236,
+                  -1.584291696548462,
+                  -0.26783648133277893,
+                  -0.26783648133277893,
+                  -0.26783648133277893,
+                  -0.1893104612827301,
+                  -0.1893104612827301,
+                  4.349094867706299,
+                  1.9132827520370483,
+                  1.9132827520370483,
+                  -0.9437543749809265,
+                  -0.9437543749809265,
+                  -0.9437543749809265,
+                  1.6990066766738892,
+                  -0.46372830867767334,
+                  -0.46372830867767334,
+                  3.9109973907470703,
+                  2.5394675731658936,
+                  -0.6581198573112488,
+                  -0.6875866651535034,
+                  -0.6581198573112488,
+                  2.9478397369384766,
+                  3.786407709121704,
+                  -0.18921509385108948,
+                  -0.47887086868286133,
+                  4.583309173583984,
+                  -1.6882034540176392,
+                  -0.45196714997291565,
+                  -0.45196714997291565,
+                  -0.05155562609434128,
+                  -0.05155562609434128,
+                  0.8385598063468933,
+                  3.157212734222412,
+                  -0.7748444080352783,
+                  -0.7748444080352783,
+                  -0.7748444080352783,
+                  -1.5405937433242798,
+                  -1.5405937433242798,
+                  -0.43057239055633545,
+                  -0.43057239055633545,
+                  -0.43057239055633545,
+                  -0.43057239055633545,
+                  -0.3964315950870514,
+                  -0.3964315950870514,
+                  -0.2293710559606552,
+                  -0.2293710559606552,
+                  -0.2293710559606552,
+                  2.1213736534118652,
+                  -1.3599581718444824,
+                  -0.08662747591733932,
+                  -0.08662747591733932,
+                  2.09641432762146,
+                  -0.5035806894302368,
+                  0.748573899269104,
+                  -0.018356673419475555,
+                  -0.018356673419475555,
+                  -0.8945030570030212,
+                  -0.8945030570030212,
+                  -0.8945030570030212,
+                  -0.18908654153347015,
+                  3.6531107425689697,
+                  3.6531107425689697,
+                  1.2594605684280396,
+                  1.2594605684280396,
+                  -0.6441490650177002,
+                  -0.6441490650177002,
+                  2.435746669769287,
+                  2.3187060356140137,
+                  2.4430975914001465,
+                  2.4430975914001465,
+                  0.7505275608869881
+                ],
+                [
+                  -0.4792403280735016,
+                  -1.6478829383850098,
+                  -0.0524444542825222,
+                  -1.072387933731079,
+                  -0.42079299688339233,
+                  -0.15873609483242035,
+                  -0.15873609483242035,
+                  -0.8007434010505676,
+                  3.033329963684082,
+                  -0.271843284368515,
+                  -1.8480939865112305,
+                  -0.49169352650642395,
+                  -3.27437424659729,
+                  -0.5831628441810608,
+                  -2.531409502029419,
+                  1.6082067489624023,
+                  -0.5831628441810608,
+                  -0.19686059653759003,
+                  -0.9921428561210632,
+                  -1.1518611907958984,
+                  1.3403912782669067,
+                  -5.14978551864624,
+                  1.3569672107696533,
+                  -0.8891862034797668,
+                  -0.010455705225467682,
+                  -0.010455705225467682,
+                  -0.010455705225467682,
+                  0.4469450116157532,
+                  -1.303524374961853,
+                  -3.051119565963745,
+                  -4.219448089599609,
+                  -0.20416775345802307,
+                  2.787198543548584,
+                  -0.20416775345802307,
+                  -2.908158540725708,
+                  1.4922724962234497,
+                  -1.8143088817596436,
+                  -1.8143088817596436,
+                  -1.1975646018981934,
+                  1.909666895866394,
+                  -0.2556264400482178,
+                  -1.1045327186584473,
+                  2.0617868900299072,
+                  1.1341331005096436,
+                  1.1341331005096436,
+                  -1.1320463418960571,
+                  -1.1320463418960571,
+                  -1.614414095878601,
+                  0.3304678201675415,
+                  -1.316672444343567,
+                  -1.316672444343567,
+                  -1.316672444343567,
+                  -2.7609663009643555,
+                  -3.137559413909912,
+                  1.6919788122177124,
+                  1.5041941404342651,
+                  -3.5261011123657227,
+                  -1.732079029083252,
+                  0.9614962339401245,
+                  -2.4720394611358643,
+                  -2.7442660331726074,
+                  1.9563310146331787,
+                  -0.7436038851737976,
+                  -1.5146533250808716,
+                  -0.6192606091499329,
+                  -0.6192606091499329,
+                  -0.6192606091499329,
+                  -0.6192606091499329,
+                  -0.6192606091499329,
+                  -0.8591722846031189,
+                  -0.8591722846031189,
+                  -0.8591722846031189,
+                  0.7696576714515686,
+                  -2.4202070236206055,
+                  -4.545232772827148,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.4421772956848145,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.7236354947090149,
+                  4.08576774597168,
+                  0,
+                  0,
+                  -0.13754378259181976,
+                  0.9997053742408752,
+                  1.7216598987579346,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.1948236227035522,
+                  -1.3345317840576172,
+                  -0.8080012202262878,
+                  -1.3632056713104248,
+                  -1.0175682306289673,
+                  -4.65160608291626,
+                  -0.7998057007789612,
+                  2.7117490768432617,
+                  -0.7998057007789612,
+                  -0.7998057007789612,
+                  -0.7998057007789612,
+                  -0.7998057007789612,
+                  -0.7061958312988281,
+                  -0.7061958312988281,
+                  -0.7061958312988281,
+                  0,
+                  0,
+                  -1.499489665031433,
+                  -1.499489665031433,
+                  -1.7149996757507324,
+                  0.8753217458724976,
+                  0.3011547923088074,
+                  -1.499489665031433,
+                  -1.499489665031433,
+                  -0.1971394270658493,
+                  -0.2425655573606491,
+                  1.0107958316802979,
+                  -0.47224175930023193,
+                  3.1146914958953857,
+                  -2.196068286895752,
+                  1.3704700469970703,
+                  4.9854607582092285,
+                  1.4466438293457031,
+                  0.9077063202857971,
+                  -1.3671211004257202,
+                  1.7181401252746582,
+                  -0.12851352989673615,
+                  0.9592951536178589,
+                  0.11884929984807968,
+                  1.1948236227035522,
+                  1.1948236227035522,
+                  1.1948236227035522,
+                  1.1948236227035522,
+                  0.7110615372657776,
+                  0.7110615372657776,
+                  -0.7062484622001648,
+                  -0.7062484622001648,
+                  -0.7062484622001648,
+                  -0.7062484622001648,
+                  -0.5466951131820679,
+                  -0.5466951131820679,
+                  -0.9661076664924622,
+                  -0.9661076664924622,
+                  -1.2945644855499268,
+                  -0.9661076664924622,
+                  1.0551351308822632,
+                  -0.1152915433049202,
+                  -0.13754378259181976,
+                  -0.13754378259181976,
+                  -0.13754378259181976,
+                  -0.23470014333724976,
+                  -3.612607955932617,
+                  -0.23470014333724976,
+                  0.43209022283554077,
+                  1.937896490097046,
+                  -0.8294257521629333,
+                  -1.9400070905685425,
+                  1.9646222591400146,
+                  0.10501176863908768,
+                  3.5684919357299805,
+                  1.768678069114685,
+                  0.10501176863908768,
+                  4.403765678405762,
+                  1.466585397720337,
+                  0.6408596038818359,
+                  1.9511559009552002,
+                  2.716559886932373,
+                  -0.7892428636550903,
+                  1.904172658920288,
+                  0.8090646862983704,
+                  1.4072932004928589,
+                  1.8169804811477661,
+                  4.190717697143555,
+                  4.428048610687256,
+                  1.8637523651123047,
+                  1.503202199935913,
+                  3.3236496448516846,
+                  0.4285755157470703,
+                  0.6004706621170044,
+                  0.6004706621170044,
+                  0.6004706621170044,
+                  -0.5990957021713257,
+                  1.4520750045776367,
+                  2.215546131134033,
+                  3.448106527328491,
+                  0.47192421555519104,
+                  0.994136393070221,
+                  1.7545148134231567,
+                  -0.10073888301849365,
+                  1.1250698566436768,
+                  1.1250698566436768,
+                  3.7160370349884033,
+                  2.1995882987976074,
+                  4.08576774597168,
+                  4.08576774597168,
+                  1.3182910680770874,
+                  3.0466904640197754,
+                  -0.758992612361908,
+                  3.884230613708496,
+                  -0.006539634428918362,
+                  2.2034053802490234,
+                  3.1904072761535645,
+                  2.2034053802490234,
+                  2.3329901695251465,
+                  -0.19369228184223175,
+                  -0.19963815808296204,
+                  2.388906478881836,
+                  0.6799594759941101,
+                  3.4832725524902344,
+                  -0.16580882668495178,
+                  1.2857180833816528,
+                  -0.6004243493080139,
+                  1.2857180833816528,
+                  1.2948040962219238,
+                  1.2948040962219238,
+                  0.9997053742408752,
+                  0.4503351151943207,
+                  1.0105955600738525,
+                  4.025014877319336,
+                  3.033276081085205,
+                  -1.1591172218322754,
+                  2.9087271690368652,
+                  1.735946536064148,
+                  2.7129809856414795,
+                  2.2307472229003906,
+                  4.567956924438477,
+                  1.51124906539917,
+                  0.33616864681243896,
+                  2.228849172592163,
+                  0.4904906749725342,
+                  3.567230224609375,
+                  -3.5226709842681885,
+                  -4.786288738250732,
+                  -3.00180983543396,
+                  -3.506747245788574,
+                  0.16752785444259644,
+                  -2.5410208702087402,
+                  -3.4960882663726807,
+                  -0.8586955070495605,
+                  -0.5331900715827942,
+                  -3.956651449203491,
+                  -1.101203441619873,
+                  -1.101203441619873,
+                  -1.101203441619873,
+                  1.1856657266616821,
+                  1.1856657266616821,
+                  -3.212299346923828,
+                  -1.3969898223876953,
+                  -1.3969898223876953,
+                  -1.7124451398849487,
+                  -1.7124451398849487,
+                  -1.7124451398849487,
+                  -2.158254384994507,
+                  2.6986656188964844,
+                  2.6986656188964844,
+                  -1.0524487495422363,
+                  -1.558497428894043,
+                  -1.7371408939361572,
+                  -3.7713685035705566,
+                  -1.7371408939361572,
+                  -2.167123317718506,
+                  -3.2442843914031982,
+                  -2.646812915802002,
+                  -0.055909063667058945,
+                  -0.8452134132385254,
+                  3.8475825786590576,
+                  0,
+                  0,
+                  0.5628213882446289,
+                  0.5628213882446289,
+                  -0.9886941313743591,
+                  -2.811570405960083,
+                  -0.32251980900764465,
+                  -0.32251980900764465,
+                  -0.32251980900764465,
+                  2.495666027069092,
+                  2.495666027069092,
+                  -1.458393931388855,
+                  -1.458393931388855,
+                  -1.458393931388855,
+                  -1.458393931388855,
+                  -1.0036457777023315,
+                  -1.0036457777023315,
+                  1.0316835641860962,
+                  1.0316835641860962,
+                  1.0316835641860962,
+                  -3.9064340591430664,
+                  -0.3652254641056061,
+                  0.831131100654602,
+                  0.831131100654602,
+                  -1.8713582754135132,
+                  -1.0622224807739258,
+                  -2.1826889514923096,
+                  -1.9773297309875488,
+                  -1.9773297309875488,
+                  3.2494308948516846,
+                  3.2494308948516846,
+                  3.2494308948516846,
+                  0.6147151589393616,
+                  -2.344696283340454,
+                  -2.344696283340454,
+                  -1.0662944316864014,
+                  -1.0662944316864014,
+                  1.7824864387512207,
+                  1.7824864387512207,
+                  -1.7932977676391602,
+                  -1.7355278730392456,
+                  -0.9033278226852417,
+                  -0.9033278226852417,
+                  2.7042516183978407
+                ],
+                [
+                  -0.24893027544021606,
+                  -1.0134080648422241,
+                  -1.9263951778411865,
+                  -0.13473966717720032,
+                  0,
+                  0,
+                  0,
+                  0.38184359669685364,
+                  -0.22764594852924347,
+                  -0.7235523462295532,
+                  -0.13473966717720032,
+                  -1.336272954940796,
+                  -2.268324613571167,
+                  -0.13473966717720032,
+                  2.6157045364379883,
+                  -1.129820466041565,
+                  -0.13473966717720032,
+                  0,
+                  -1.5990573167800903,
+                  -0.19208760559558868,
+                  -0.5301654934883118,
+                  -1.8727362155914307,
+                  1.069182276725769,
+                  1.5316728353500366,
+                  0,
+                  0,
+                  0,
+                  1.5575573444366455,
+                  -1.2759586572647095,
+                  -1.4789385795593262,
+                  -1.9231237173080444,
+                  0,
+                  -0.16237115859985352,
+                  0,
+                  -1.3534926176071167,
+                  -2.0325655937194824,
+                  1.3109298944473267,
+                  1.3109298944473267,
+                  -0.4739581048488617,
+                  -2.9781229496002197,
+                  0,
+                  -0.03831001743674278,
+                  0.9907287955284119,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.8176350593566895,
+                  -1.1300140619277954,
+                  -0.11146602779626846,
+                  -0.11146602779626846,
+                  -0.11146602779626846,
+                  2.301870346069336,
+                  -1.4465104341506958,
+                  1.4295904636383057,
+                  -1.5016262531280518,
+                  2.2746527194976807,
+                  -1.2685283422470093,
+                  -1.4575616121292114,
+                  1.3318021297454834,
+                  2.5862157344818115,
+                  -2.1422462463378906,
+                  -1.5990573167800903,
+                  3.511042833328247,
+                  -0.6794242858886719,
+                  -0.6794242858886719,
+                  -0.6794242858886719,
+                  -0.6794242858886719,
+                  -0.6794242858886719,
+                  -0.04007165879011154,
+                  -0.04007165879011154,
+                  -0.04007165879011154,
+                  -0.8892375230789185,
+                  -1.6838568449020386,
+                  3.7227213382720947,
+                  -0.47556644678115845,
+                  -0.41687536239624023,
+                  -0.6446120142936707,
+                  -0.18035611510276794,
+                  -0.7882134318351746,
+                  -0.18035611510276794,
+                  -0.18035611510276794,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.6880891919136047,
+                  -1.0876896381378174,
+                  0,
+                  0,
+                  0,
+                  -0.7789314389228821,
+                  -1.1114819049835205,
+                  0,
+                  0,
+                  -0.24893027544021606,
+                  -0.24893027544021606,
+                  -0.24893027544021606,
+                  -0.24893027544021606,
+                  -1.0122724771499634,
+                  -0.4895309507846832,
+                  -1.53164803981781,
+                  -0.4895309507846832,
+                  -1.1642237901687622,
+                  -0.22265425324440002,
+                  0.1413700133562088,
+                  -0.22265425324440002,
+                  -0.22265425324440002,
+                  -0.22265425324440002,
+                  -0.22265425324440002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.0018880220595747232,
+                  -0.0018880220595747232,
+                  -0.3767138123512268,
+                  -0.0018880220595747232,
+                  -0.7193471789360046,
+                  -0.0018880220595747232,
+                  -0.0018880220595747232,
+                  -0.3580451011657715,
+                  -1.11247980594635,
+                  -0.16462266445159912,
+                  -0.16462266445159912,
+                  -0.4578140377998352,
+                  -0.16462266445159912,
+                  0.6723897457122803,
+                  -1.2823915481567383,
+                  -0.6913617849349976,
+                  0,
+                  0,
+                  -0.42395448684692383,
+                  -0.4769476354122162,
+                  -0.3375440239906311,
+                  -0.09042615443468094,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.25524982810020447,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.25524982810020447,
+                  0.11597646772861481,
+                  -0.25524982810020447,
+                  -0.24823006987571716,
+                  -0.25954729318618774,
+                  -0.1458885371685028,
+                  -0.00975972693413496,
+                  -0.7267993092536926,
+                  0,
+                  -1.300864338874817,
+                  -0.5410528182983398,
+                  0,
+                  -0.23012575507164001,
+                  -0.23012575507164001,
+                  -0.23012575507164001,
+                  -1.0518505573272705,
+                  -0.8716728687286377,
+                  -0.00975972693413496,
+                  -0.1779847890138626,
+                  0,
+                  0.5131759643554688,
+                  -0.6782786250114441,
+                  -0.8557782769203186,
+                  -0.0045249671675264835,
+                  -0.49710676074028015,
+                  -0.0045249671675264835,
+                  -0.6261422038078308,
+                  1.616934895515442,
+                  0,
+                  0,
+                  0,
+                  -1.5643112659454346,
+                  -1.1262378692626953,
+                  -0.3539900481700897,
+                  -0.6009348034858704,
+                  -0.5587450265884399,
+                  0,
+                  1.9975537061691284,
+                  -0.8398208618164062,
+                  -0.055487070232629776,
+                  -0.055487070232629776,
+                  -0.8542983531951904,
+                  -1.7528074979782104,
+                  -1.0429480075836182,
+                  -1.0429480075836182,
+                  1.9237565994262695,
+                  -1.1864597797393799,
+                  3.912053108215332,
+                  -1.5469175577163696,
+                  -0.22417888045310974,
+                  0,
+                  -0.3579414188861847,
+                  0,
+                  0,
+                  -1.4343595504760742,
+                  -0.2969776690006256,
+                  0,
+                  0,
+                  -0.2966119647026062,
+                  0,
+                  0,
+                  -0.5693020820617676,
+                  0,
+                  -0.19408279657363892,
+                  -0.19408279657363892,
+                  -0.7789314389228821,
+                  0,
+                  -0.3579414188861847,
+                  -0.0017604773165658116,
+                  -0.16237115859985352,
+                  1.515101432800293,
+                  -0.11315099149942398,
+                  -0.9733864665031433,
+                  0.25671184062957764,
+                  3.774085521697998,
+                  -1.3617844581604004,
+                  -0.07841808348894119,
+                  0,
+                  1.6682201623916626,
+                  0,
+                  -0.11852463334798813,
+                  1.9567991495132446,
+                  -0.7232262492179871,
+                  2.5214178562164307,
+                  4.641517639160156,
+                  0.41294294595718384,
+                  -0.7004917860031128,
+                  -0.003373222192749381,
+                  -0.11315099149942398,
+                  -0.8398037552833557,
+                  6.207341194152832,
+                  1.1257699728012085,
+                  1.1257699728012085,
+                  1.1257699728012085,
+                  -0.07841808348894119,
+                  -0.07841808348894119,
+                  -0.18994927406311035,
+                  -0.05310703441500664,
+                  -0.05310703441500664,
+                  3.17885684967041,
+                  3.17885684967041,
+                  3.17885684967041,
+                  1.3463399410247803,
+                  -0.10809116065502167,
+                  -0.10809116065502167,
+                  -1.2759586572647095,
+                  0.8403610587120056,
+                  3.6605942249298096,
+                  5.167153358459473,
+                  3.6605942249298096,
+                  -0.22417888045310974,
+                  -0.3913131654262543,
+                  2.5208816528320312,
+                  1.3676315546035767,
+                  -2.4755351543426514,
+                  -0.4972522556781769,
+                  -1.6861906051635742,
+                  -1.6861906051635742,
+                  -0.3579414188861847,
+                  -0.3579414188861847,
+                  -0.09042615443468094,
+                  -0.3375440239906311,
+                  2.0721991062164307,
+                  2.0721991062164307,
+                  2.0721991062164307,
+                  -0.1789848357439041,
+                  -0.1789848357439041,
+                  2.2181177139282227,
+                  2.2181177139282227,
+                  2.2181177139282227,
+                  2.2181177139282227,
+                  -0.1597304493188858,
+                  -0.1597304493188858,
+                  -0.41992104053497314,
+                  -0.41992104053497314,
+                  -0.41992104053497314,
+                  -0.0681486502289772,
+                  2.1201112270355225,
+                  -0.5410528182983398,
+                  -0.5410528182983398,
+                  -0.5693020820617676,
+                  -0.8336603045463562,
+                  -1.3934611082077026,
+                  1.5065747499465942,
+                  1.5065747499465942,
+                  -0.15622392296791077,
+                  -0.15622392296791077,
+                  -0.15622392296791077,
+                  -0.03334757313132286,
+                  -0.2895418107509613,
+                  -0.2895418107509613,
+                  -0.35298165678977966,
+                  -0.35298165678977966,
+                  -0.480959415435791,
+                  -0.480959415435791,
+                  -0.09037358313798904,
+                  -0.16799499094486237,
+                  -0.19208760559558868,
+                  -0.19208760559558868,
+                  -1.6783282431906883
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "intentDomains": {},
+    "extraSentences": [
+      [
+        "en",
+        "Illegal encroachment on my farmland affecting my livelihood."
+      ],
+      [
+        "en",
+        "Need assistance to resolve a property boundary dispute with my neighbor."
+      ],
+      [
+        "en",
+        "Reporting unauthorized construction on government land in my locality."
+      ],
+      [
+        "en",
+        "Encroachment on temple land reported by local residents."
+      ],
+      [
+        "en",
+        "Petition regarding industrial waste contaminating farmland water sources."
+      ],
+      [
+        "en",
+        "Land disputes in rural areas need faster resolution mechanisms."
+      ],
+      [
+        "en",
+        "Illegal encroachment on government land requesting immediate action."
+      ],
+      [
+        "en",
+        "Request for setting up special courts for resolving land cases."
+      ],
+      [
+        "en",
+        "Issues with real estate scams request for stricter regulations."
+      ],
+      [
+        "en",
+        "Need for better zoning regulations to prevent unplanned urbanization."
+      ],
+      [
+        "en",
+        "Need for regularization of unauthorized housing colonies."
+      ],
+      [
+        "en",
+        "Petition against forced evictions without proper compensation."
+      ],
+      [
+        "en",
+        "Petition for granting land rights to indigenous communities."
+      ],
+      [
+        "en",
+        "Need for a transparent system to track land title ownership."
+      ],
+      [
+        "en",
+        "Disputes over agricultural land ownership need for legal intervention."
+      ],
+      [
+        "en",
+        "Land mafias exploiting loopholes need urgent intervention."
+      ],
+      [
+        "en",
+        "Need for a public land monitoring system to track encroachments."
+      ],
+      [
+        "en",
+        "Petition to stop deforestation due to illegal land development."
+      ],
+      [
+        "en",
+        "Appeal for digitization of land records for transparency."
+      ],
+      [
+        "en",
+        "Illegal conversion of agricultural land for commercial use seeking action."
+      ],
+      [
+        "en",
+        "Need for better transparency in revenue collection from local businesses."
+      ],
+      [
+        "en",
+        "Petition for tax amnesty program to help defaulters pay overdue taxes."
+      ],
+      [
+        "en",
+        "Request for tax incentives for renewable energy businesses."
+      ],
+      [
+        "en",
+        "Petition against unfair revenue collection on ancestral property."
+      ],
+      [
+        "en",
+        "Delayed salary payments to government employees demand for prompt release."
+      ],
+      [
+        "en",
+        "Need for better online tax payment infrastructure."
+      ],
+      [
+        "en",
+        "Application for widow pension under the welfare scheme."
+      ],
+      [
+        "en",
+        "Request for community center maintenance funding under social welfare programs."
+      ],
+      [
+        "en",
+        "Seeking financial aid for a differently-abled person to purchase assistive devices."
+      ],
+      [
+        "en",
+        "Application to enroll in a government-provided housing welfare scheme."
+      ],
+      [
+        "en",
+        "Request for simplified tax return filing process."
+      ],
+      [
+        "en",
+        "Mismanagement of collected tax funds request for audit."
+      ],
+      [
+        "en",
+        "Inconsistent property valuation for taxation request for standardization."
+      ],
+      [
+        "en",
+        "Request to reduce property tax rates in rural areas."
+      ],
+      [
+        "en",
+        "Appeal for waiver of agricultural land tax due to poor harvest."
+      ],
+      [
+        "en",
+        "Need for a structured taxation policy for freelancers."
+      ],
+      [
+        "en",
+        "Assistance needed for senior citizen welfare under healthcare and pension schemes."
+      ],
+      [
+        "en",
+        "Request for affordable childcare facilities for working mothers."
+      ],
+      [
+        "en",
+        "Demand for better employment benefits for marginalized communities."
+      ],
+      [
+        "en",
+        "Petition for improving sanitation and hygiene facilities in slums."
+      ],
+      [
+        "en",
+        "Request for better maternity benefits for working women."
+      ],
+      [
+        "en",
+        "Need for financial assistance for unemployed youth."
+      ],
+      [
+        "en",
+        "Demand for free healthcare services for elderly citizens."
+      ],
+      [
+        "en",
+        "Petition for increasing pension for senior citizens."
+      ],
+      [
+        "en",
+        "Request for free public transport for physically challenged individuals."
+      ],
+      [
+        "en",
+        "Appeal for setting up more welfare centers in rural areas."
+      ],
+      [
+        "en",
+        "Demand for better employment benefits for marginalized communities."
+      ],
+      [
+        "en",
+        "Petition to increase social welfare funds allocation."
+      ],
+      [
+        "en",
+        "Need for better mental health support services."
+      ],
+      [
+        "en",
+        "Appeal for better housing schemes for the homeless."
+      ],
+      [
+        "en",
+        "Request for better implementation of social welfare schemes."
+      ],
+      [
+        "en",
+        "Need for assistance in providing midday meals in schools."
+      ],
+      [
+        "en",
+        "Demand for stricter monitoring of ration shop distributions."
+      ],
+      [
+        "en",
+        "Request for building shelters for street children."
+      ],
+      [
+        "en",
+        "Petition to increase welfare schemes for widows."
+      ],
+      [
+        "en",
+        "Request for subsidies on medicines for low-income groups."
+      ],
+      [
+        "en",
+        "Petition for providing textbooks for free in rural schools."
+      ],
+      [
+        "en",
+        "Appeal for better health services in remote villages."
+      ],
+      [
+        "en",
+        "Demand for better pensions for retired government employees."
+      ],
+      [
+        "en",
+        "Request for better urban slum redevelopment programs."
+      ],
+      [
+        "en",
+        "Petition to improve education facilities in underdeveloped areas."
+      ],
+      [
+        "en",
+        "Demand for reducing waiting times for welfare scheme approvals."
+      ],
+      [
+        "en",
+        "Request for the establishment of affordable health clinics in villages."
+      ],
+      [
+        "en",
+        "Need for implementing skill development programs for youth."
+      ],
+      [
+        "en",
+        "Appeal for better housing projects for low-income families."
+      ],
+      [
+        "en",
+        "Petition for providing safe drinking water in rural areas."
+      ],
+      [
+        "en",
+        "Request for measures to improve sanitation in schools."
+      ],
+      [
+        "en",
+        "Need for increasing employment opportunities in rural areas."
+      ],
+      [
+        "en",
+        "Petition to address child labor issues effectively."
+      ],
+      [
+        "en",
+        "Request to enhance nutrition programs for children."
+      ],
+      [
+        "en",
+        "Request to improve disaster relief measures for flood-affected areas."
+      ],
+      [
+        "en",
+        "Demand for better road infrastructure in rural regions."
+      ],
+      [
+        "en",
+        "Appeal for stricter enforcement of child labor laws."
+      ],
+      [
+        "en",
+        "Petition to ensure safe drinking water supply in urban slums."
+      ],
+      [
+        "en",
+        "Request for creating more job opportunities in tribal regions."
+      ],
+      [
+        "en",
+        "Need for better policies to ensure the safety of women traveling at night."
+      ],
+      [
+        "en",
+        "Request to enhance quality of primary education in public schools."
+      ],
+      [
+        "en",
+        "Demand for a faster resolution mechanism for property disputes."
+      ],
+      [
+        "en",
+        "Appeal to expand internet connectivity in remote villages."
+      ],
+      [
+        "en",
+        "Petition for regular inspections to curb building code violations."
+      ],
+      [
+        "en",
+        "Request for better sanitation facilities in flood-affected regions."
+      ],
+      [
+        "en",
+        "Appeal for more job opportunities for people with disabilities."
+      ],
+      [
+        "en",
+        "Petition for stricter rules regarding industrial pollution."
+      ],
+      [
+        "en",
+        "Request for additional street lighting to prevent accidents."
+      ],
+      [
+        "en",
+        "Demand for providing agricultural subsidies for small farmers."
+      ],
+      [
+        "en",
+        "Need for women’s safety programs in public transport systems."
+      ],
+      [
+        "en",
+        "Petition for stricter enforcement of anti-corruption laws."
+      ],
+      [
+        "en",
+        "Request for disaster management training programs."
+      ],
+      [
+        "en",
+        "Petition for more transparent land allocation policies."
+      ],
+      [
+        "en",
+        "Demand for faster resolution of cases involving property inheritance."
+      ],
+      [
+        "en",
+        "Need for skill development programs for unemployed youth."
+      ],
+      [
+        "en",
+        "Petition for promoting affordable housing initiatives for low-income families."
+      ],
+      [
+        "en",
+        "Demand for improved public healthcare facilities in urban slums."
+      ],
+      [
+        "en",
+        "Request for better waste management systems in rural areas."
+      ],
+      [
+        "en",
+        "Appeal to provide higher financial aid to small-scale farmers."
+      ],
+      [
+        "en",
+        "Petition for faster resolution of labor dispute cases."
+      ],
+      [
+        "en",
+        "Need for stricter action against counterfeit goods in local markets."
+      ],
+      [
+        "en",
+        "Request to modernize public infrastructure in educational institutions."
+      ],
+      [
+        "en",
+        "Demand for better emergency response systems during natural disasters."
+      ],
+      [
+        "en",
+        "Appeal for more focus on providing clean drinking water in schools."
+      ],
+      [
+        "en",
+        "Appeal for allocating welfare funds to tribal communities."
+      ],
+      [
+        "en",
+        "Request for upgrading government hospitals with better equipment."
+      ],
+      [
+        "en",
+        "Petition for more schools in remote areas for tribal children."
+      ],
+      [
+        "en",
+        "Request to address electricity supply issues in rural areas."
+      ],
+      [
+        "en",
+        "Demand for better implementation of road safety measures."
+      ],
+      [
+        "en",
+        "Petition for stricter laws against environmental pollution."
+      ],
+      [
+        "en",
+        "Appeal to improve working conditions for sanitation workers."
+      ],
+      [
+        "en",
+        "Request to ensure timely delivery of ration supplies."
+      ],
+      [
+        "en",
+        "Petition for measures to protect public parks from encroachment."
+      ],
+      [
+        "en",
+        "Need for better street lighting in high-crime neighborhoods."
+      ],
+      [
+        "en",
+        "Request to improve flood warning systems in high-risk zones."
+      ],
+      [
+        "en",
+        "Appeal for more vocational training programs for rural youth."
+      ],
+      [
+        "en",
+        "Petition to increase rural electrification efforts."
+      ],
+      [
+        "en",
+        "Request for effective utilization of municipal tax revenue for public parks."
+      ],
+      [
+        "en",
+        "Demand for better public transport facilities in remote areas."
+      ],
+      [
+        "en",
+        "Petition for stricter action on waste management violations."
+      ],
+      [
+        "en",
+        "Request for programs to empower women entrepreneurs."
+      ],
+      [
+        "en",
+        "Appeal for expanding e-governance services in remote regions."
+      ],
+      [
+        "en",
+        "Demand for financial support for small-scale industries post-pandemic."
+      ],
+      [
+        "en",
+        "Petition to construct all-weather roads in cyclone-prone areas."
+      ]
+    ]
+  },
+  "ner": {
+    "settings": {
+      "tag": "ner",
+      "entityPreffix": "%",
+      "entitySuffix": "%"
+    },
+    "rules": {}
+  },
+  "nlgManager": {
+    "settings": {
+      "tag": "nlg-manager"
+    },
+    "responses": {}
+  },
+  "actionManager": {
+    "settings": {
+      "tag": "action-manager"
+    },
+    "actions": {}
+  },
+  "slotManager": {}
+}

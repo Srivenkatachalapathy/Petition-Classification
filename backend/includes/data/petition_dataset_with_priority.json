@@ -1,0 +1,852 @@
+[
+  {
+    "PetitionText": "Illegal encroachment on my farmland affecting my livelihood.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Need assistance to resolve a property boundary dispute with my neighbor.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Reporting unauthorized construction on government land in my locality.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Encroachment on temple land reported by local residents.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition regarding industrial waste contaminating farmland water sources.",
+    "Department": "land_management",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Land disputes in rural areas need faster resolution mechanisms.",
+    "Department": "land_management",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3
+  },
+  {
+    "PetitionText": "Illegal encroachment on government land requesting immediate action.",
+    "Department": "land_management",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Request for setting up special courts for resolving land cases.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Issues with real estate scams request for stricter regulations.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Need for better zoning regulations to prevent unplanned urbanization.",
+    "Department": "land_management",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 3,
+    "PriorityScore": 2.5
+  },
+  {
+    "PetitionText": "Need for regularization of unauthorized housing colonies.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition against forced evictions without proper compensation.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Petition for granting land rights to indigenous communities.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Need for a transparent system to track land title ownership.",
+    "Department": "land_management",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 3,
+    "PriorityScore": 2.5
+  },
+  {
+    "PetitionText": "Disputes over agricultural land ownership need for legal intervention.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Land mafias exploiting loopholes need urgent intervention.",
+    "Department": "land_management",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Need for a public land monitoring system to track encroachments.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Petition to stop deforestation due to illegal land development.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Appeal for digitization of land records for transparency.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Illegal conversion of agricultural land for commercial use seeking action.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+
+  {
+    "PetitionText": "Need for better transparency in revenue collection from local businesses.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition for tax amnesty program to help defaulters pay overdue taxes.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Request for tax incentives for renewable energy businesses.",
+    "Department": "revenue",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 5,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition against unfair revenue collection on ancestral property.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 3,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Delayed salary payments to government employees demand for prompt release.",
+    "Department": "revenue",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Need for better online tax payment infrastructure.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Application for widow pension under the welfare scheme.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Request for community center maintenance funding under social welfare programs.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Seeking financial aid for a differently-abled person to purchase assistive devices.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Application to enroll in a government-provided housing welfare scheme.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+
+  {
+    "PetitionText": "Request for simplified tax return filing process.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Mismanagement of collected tax funds request for audit.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 3,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Inconsistent property valuation for taxation request for standardization.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Request to reduce property tax rates in rural areas.",
+    "Department": "revenue",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3
+  },
+  {
+    "PetitionText": "Appeal for waiver of agricultural land tax due to poor harvest.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Need for a structured taxation policy for freelancers.",
+    "Department": "revenue",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 3,
+    "PriorityScore": 2.5
+  },
+  {
+    "PetitionText": "Assistance needed for senior citizen welfare under healthcare and pension schemes.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Request for affordable childcare facilities for working mothers.",
+    "Department": "welfare",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3
+  },
+  {
+    "PetitionText": "Demand for better employment benefits for marginalized communities.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Petition for improving sanitation and hygiene facilities in slums.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+
+  {
+    "PetitionText": "Request for better maternity benefits for working women.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Need for financial assistance for unemployed youth.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Demand for free healthcare services for elderly citizens.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Petition for increasing pension for senior citizens.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Request for free public transport for physically challenged individuals.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Appeal for setting up more welfare centers in rural areas.",
+    "Department": "welfare",
+    "UrgencyFactor": 2,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3
+  },
+  {
+    "PetitionText": "Demand for better employment benefits for marginalized communities.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Petition to increase social welfare funds allocation.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Need for better mental health support services.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Appeal for better housing schemes for the homeless.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+
+  {
+    "PetitionText": "Request for better implementation of social welfare schemes.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Need for assistance in providing midday meals in schools.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Demand for stricter monitoring of ration shop distributions.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Request for building shelters for street children.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Petition to increase welfare schemes for widows.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Request for subsidies on medicines for low-income groups.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Petition for providing textbooks for free in rural schools.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Appeal for better health services in remote villages.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Demand for better pensions for retired government employees.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Request for better urban slum redevelopment programs.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+
+  {
+    "PetitionText": "Petition to improve education facilities in underdeveloped areas.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Demand for reducing waiting times for welfare scheme approvals.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Request for the establishment of affordable health clinics in villages.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Need for implementing skill development programs for youth.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Appeal for better housing projects for low-income families.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Petition for providing safe drinking water in rural areas.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Request for measures to improve sanitation in schools.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Need for increasing employment opportunities in rural areas.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Petition to address child labor issues effectively.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Request to enhance nutrition programs for children.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+
+  {
+    "PetitionText": "Request to improve disaster relief measures for flood-affected areas.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Demand for better road infrastructure in rural regions.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Appeal for stricter enforcement of child labor laws.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Petition to ensure safe drinking water supply in urban slums.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Request for creating more job opportunities in tribal regions.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Need for better policies to ensure the safety of women traveling at night.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Request to enhance quality of primary education in public schools.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Demand for a faster resolution mechanism for property disputes.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Appeal to expand internet connectivity in remote villages.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition for regular inspections to curb building code violations.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+
+  {
+    "PetitionText": "Request for better sanitation facilities in flood-affected regions.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Appeal for more job opportunities for people with disabilities.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Petition for stricter rules regarding industrial pollution.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Request for additional street lighting to prevent accidents.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Demand for providing agricultural subsidies for small farmers.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Need for women’s safety programs in public transport systems.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Petition for stricter enforcement of anti-corruption laws.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Request for disaster management training programs.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition for more transparent land allocation policies.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Demand for faster resolution of cases involving property inheritance.",
+    "Department": "land_management",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+
+  {
+    "PetitionText": "Need for skill development programs for unemployed youth.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition for promoting affordable housing initiatives for low-income families.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Demand for improved public healthcare facilities in urban slums.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Request for better waste management systems in rural areas.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 3,
+    "PriorityScore": 3
+  },
+  {
+    "PetitionText": "Appeal to provide higher financial aid to small-scale farmers.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Petition for faster resolution of labor dispute cases.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Need for stricter action against counterfeit goods in local markets.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Request to modernize public infrastructure in educational institutions.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Demand for better emergency response systems during natural disasters.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Appeal for more focus on providing clean drinking water in schools.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+
+  {
+    "PetitionText": "Appeal for allocating welfare funds to tribal communities.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Request for upgrading government hospitals with better equipment.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Petition for more schools in remote areas for tribal children.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Request to address electricity supply issues in rural areas.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Demand for better implementation of road safety measures.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition for stricter laws against environmental pollution.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Appeal to improve working conditions for sanitation workers.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Request to ensure timely delivery of ration supplies.",
+    "Department": "revenue",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Petition for measures to protect public parks from encroachment.",
+    "Department": "land_management",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Need for better street lighting in high-crime neighborhoods.",
+    "Department": "law_and_order",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+
+  {
+    "PetitionText": "Request to improve flood warning systems in high-risk zones.",
+    "Department": "welfare",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Appeal for more vocational training programs for rural youth.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Petition to increase rural electrification efforts.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Request for effective utilization of municipal tax revenue for public parks.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Demand for better public transport facilities in remote areas.",
+    "Department": "welfare",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Petition for stricter action on waste management violations.",
+    "Department": "revenue",
+    "UrgencyFactor": 4,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4.5
+  },
+  {
+    "PetitionText": "Request for programs to empower women entrepreneurs.",
+    "Department": "welfare",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 5,
+    "PriorityScore": 4
+  },
+  {
+    "PetitionText": "Appeal for expanding e-governance services in remote regions.",
+    "Department": "revenue",
+    "UrgencyFactor": 3,
+    "ImportanceFactor": 4,
+    "PriorityScore": 3.5
+  },
+  {
+    "PetitionText": "Demand for financial support for small-scale industries post-pandemic.",
+    "Department": "revenue",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 5,
+    "PriorityScore": 5
+  },
+  {
+    "PetitionText": "Petition to construct all-weather roads in cyclone-prone areas.",
+    "Department": "revenue",
+    "UrgencyFactor": 5,
+    "ImportanceFactor": 4,
+    "PriorityScore": 4.5
+  }
+]
