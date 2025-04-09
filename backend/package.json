@@ -20,6 +20,7 @@
     "ml-regression": "^6.2.0",
     "mysql": "^2.18.1",
     "mysql2": "^3.13.0",
-    "node-nlp": "^5.0.0-alpha.5"
+    "node-nlp": "^5.0.0-alpha.5",
+    "nodemailer": "^6.10.0"
   }
 }

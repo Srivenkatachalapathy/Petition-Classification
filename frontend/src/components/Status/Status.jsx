@@ -2,14 +2,15 @@ import React, { useState } from 'react'; // Import React and useState for managi
 import { Search, Mail, Shield } from 'lucide-react'; // Import icons from lucide-react
 import './Status.css'; // Import CSS file for styling
 import Header from '../Header/Header';
+import axios from 'axios';
 
 // Create a component called Status
 const Status = () => {
   // Create a state to store form inputs
   const [formData, setFormData] = useState({
-    petition_number: '', // Petition number input
-    aadhar: '',         // Aadhar number input
-    emailid: '',       // Email input
+    petition_number: '2025PET003', // Petition number input
+    aadhar: '123456789012',         // Aadhar number input
+    emailid: 'msrivenkatachalapathy@gmail.com',       // Email input
     otp: ''           // OTP input
   });
 
@@ -29,31 +30,41 @@ const Status = () => {
     });
   };
 
-  // Function to handle sending OTP
-  const handleSendOTP = (event) => {
-    event.preventDefault(); // Prevent page refresh
-    
+  const handleSendOTP = async (event) => {
+    // event.preventDefault(); // Prevent page refresh
+  
     // Get form values
     const { petition_number, aadhar, emailid } = formData;
-    
+  
     // Check if all fields are filled
     if (!petition_number || !aadhar || !emailid) {
       setError('Please fill all required fields');
       return;
     }
-    
+  
     setVerifying(true);  // Show loading
-    setError(null);     // Clear any previous errors
-    
-    // Fake delay to simulate sending OTP
-    setTimeout(() => {
-      console.log('Sending OTP to:', emailid);
+    setError(null);      // Clear any previous errors
+  
+    try {
+      const response = await axios.post('http://localhost:5000/backend/send-otp', {mailID: emailid })
+  
+      // const data = await response.json();
+  
+      if (response.status==200) {
+        console.log('OTP sent successfully:', response.otp); // remove in production
+        setOtpSent(true);
+        setStep('otp');
+      } else {
+        throw new Error(response.error || 'Failed to send OTP');
+      }
+    } catch (err) {
+      console.error('Error:', err);
+      setError('Failed to send OTP. Please try again.');
+    } finally {
       setVerifying(false); // Hide loading
-      setOtpSent(true);    // Mark OTP as sent
-      setStep('otp');     // Switch to OTP form
-      setError(null);     // Clear errors
-    }, 1500); // Wait 1.5 seconds
+    }
   };
+  
 
   // Function to verify OTP
   const handleVerifyOTP = (event) => {
@@ -158,6 +169,7 @@ const Status = () => {
                   type="submit"
                   disabled={verifying}
                   className={`status-button ${verifying ? 'loading' : ''}`}
+                  onClick={() => handleSendOTP()}
                 >
                   {verifying ? 'Sending OTP...' : 'Send OTP'}
                 </button>

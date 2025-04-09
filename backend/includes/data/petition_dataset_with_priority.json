@@ -510,13 +510,6 @@
     "PriorityScore": 3.5
   },
   {
-    "PetitionText": "Appeal for stricter enforcement of child labor laws.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 4,
-    "ImportanceFactor": 5,
-    "PriorityScore": 4.5
-  },
-  {
     "PetitionText": "Petition to ensure safe drinking water supply in urban slums.",
     "Department": "welfare",
     "UrgencyFactor": 5,
@@ -529,13 +522,6 @@
     "UrgencyFactor": 3,
     "ImportanceFactor": 4,
     "PriorityScore": 3.5
-  },
-  {
-    "PetitionText": "Need for better policies to ensure the safety of women traveling at night.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 4,
-    "ImportanceFactor": 5,
-    "PriorityScore": 4.5
   },
   {
     "PetitionText": "Request to enhance quality of primary education in public schools.",
@@ -559,14 +545,6 @@
     "PriorityScore": 3.5
   },
   {
-    "PetitionText": "Petition for regular inspections to curb building code violations.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 3,
-    "ImportanceFactor": 4,
-    "PriorityScore": 3.5
-  },
-
-  {
     "PetitionText": "Request for better sanitation facilities in flood-affected regions.",
     "Department": "welfare",
     "UrgencyFactor": 5,
@@ -588,32 +566,11 @@
     "PriorityScore": 4
   },
   {
-    "PetitionText": "Request for additional street lighting to prevent accidents.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 3,
-    "ImportanceFactor": 4,
-    "PriorityScore": 3.5
-  },
-  {
     "PetitionText": "Demand for providing agricultural subsidies for small farmers.",
     "Department": "revenue",
     "UrgencyFactor": 3,
     "ImportanceFactor": 4,
     "PriorityScore": 3.5
-  },
-  {
-    "PetitionText": "Need for women’s safety programs in public transport systems.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 4,
-    "ImportanceFactor": 5,
-    "PriorityScore": 4.5
-  },
-  {
-    "PetitionText": "Petition for stricter enforcement of anti-corruption laws.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 5,
-    "ImportanceFactor": 5,
-    "PriorityScore": 5
   },
   {
     "PetitionText": "Request for disaster management training programs.",
@@ -673,32 +630,11 @@
     "PriorityScore": 4.5
   },
   {
-    "PetitionText": "Petition for faster resolution of labor dispute cases.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 4,
-    "ImportanceFactor": 4,
-    "PriorityScore": 4
-  },
-  {
-    "PetitionText": "Need for stricter action against counterfeit goods in local markets.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 3,
-    "ImportanceFactor": 4,
-    "PriorityScore": 3.5
-  },
-  {
     "PetitionText": "Request to modernize public infrastructure in educational institutions.",
     "Department": "welfare",
     "UrgencyFactor": 4,
     "ImportanceFactor": 5,
     "PriorityScore": 4.5
-  },
-  {
-    "PetitionText": "Demand for better emergency response systems during natural disasters.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 5,
-    "ImportanceFactor": 5,
-    "PriorityScore": 5
   },
   {
     "PetitionText": "Appeal for more focus on providing clean drinking water in schools.",
@@ -737,20 +673,6 @@
     "PriorityScore": 4
   },
   {
-    "PetitionText": "Demand for better implementation of road safety measures.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 3,
-    "ImportanceFactor": 4,
-    "PriorityScore": 3.5
-  },
-  {
-    "PetitionText": "Petition for stricter laws against environmental pollution.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 4,
-    "ImportanceFactor": 5,
-    "PriorityScore": 4.5
-  },
-  {
     "PetitionText": "Appeal to improve working conditions for sanitation workers.",
     "Department": "welfare",
     "UrgencyFactor": 4,
@@ -771,14 +693,6 @@
     "ImportanceFactor": 4,
     "PriorityScore": 3.5
   },
-  {
-    "PetitionText": "Need for better street lighting in high-crime neighborhoods.",
-    "Department": "law_and_order",
-    "UrgencyFactor": 4,
-    "ImportanceFactor": 5,
-    "PriorityScore": 4.5
-  },
-
   {
     "PetitionText": "Request to improve flood warning systems in high-risk zones.",
     "Department": "welfare",

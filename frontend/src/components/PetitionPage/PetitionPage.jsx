@@ -8,15 +8,15 @@ import axios from 'axios';
 const PetitionPage = () => {
   // useState to store all form data in one object
   const [formData, setFormData] = useState({
-    petitioners_name: 'sri', // Petitioner's name
-    aadhar: '123',           // Aadhar number
-    emailid: 'hui',          // Email address
-    phone: '789',            // Phone number
-    address: 'kl',          // Full address
-    taluk: 'kk',            // Taluk
-    city: 'uu',             // City
-    district: 'hu',         // District
-    pincode: '789',          // Pincode
+    petitioners_name: 'HARISH', // Petitioner's name
+    aadhar: '123456789012',           // Aadhar number
+    emailid: 'harish@gmail.com',          // Email address
+    phone: '9874561230',            // Phone number
+    address: 'Karaikudi',          // Full address
+    taluk: 'Karaikudi',            // Taluk
+    city: 'Karaikudi',             // City
+    district: 'Sivagangai',         // District
+    pincode: '630205',          // Pincode
     file:''
   });
   const [isChecked,setChecked]=useState(false);
@@ -67,7 +67,10 @@ const PetitionPage = () => {
             // headers: { "Content-Type": "application/json" }
         })
         .catch(err=> console.log(err));
-        alert("Petition submitted successfully: " + response.data.petition_number);
+        alert("Petition submitted successfully:\nPetition number:" + response.data.petition_number +"\nDepartment:" + response.data.Department );
+        // +"\nPriority value:" + response.data.PriorityScore);
+        // alert("Petition submitted successfully: " + response.data.Department);
+        // alert("Petition submitted successfully: " + response.data.PriorityScore);
     } catch (error) {
         console.error("Error submitting petition:", error);
     }

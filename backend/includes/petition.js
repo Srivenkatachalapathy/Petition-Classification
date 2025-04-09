@@ -3,6 +3,7 @@ const fs = require("fs").promises; // Using promises for async renaming
 const path = require("path");
 const tf = require("@tensorflow/tfjs"); // Import TensorFlow.js
 const { NlpManager } = require("node-nlp");
+// const { off } = require("process");
 
 const manager = new NlpManager({ languages: ["en"] });
 
@@ -55,19 +56,51 @@ async function loadDataset() {
   }
 })();
 
+// async function trainModel() {
+//   const X = tf.tensor2d(
+//     dataset.map((entry) => [entry.UrgencyFactor, entry.ImportanceFactor]),
+//     [dataset.length, 2]
+//   );
+//   const y = tf.tensor2d(
+//     dataset.map((entry) => [entry.PriorityScore]),
+//     [dataset.length, 1]
+//   );
+
+//   const model = tf.sequential();
+//   model.add(tf.layers.dense({ units: 1, inputShape: [2] }));
+//   // model.compile({ optimizer: "sgd", loss: "meanSquaredError" });
+//   model.compile({ optimizer: "adam", loss: "meanSquaredError" });
+
+
+//   await model.fit(X, y, { epochs: 100 });
+//   return model;
+// }
+
 async function trainModel() {
+  // Normalize inputs to improve stability
+  const maxUrgency = Math.max(...dataset.map((d) => d.UrgencyFactor));
+  const maxImportance = Math.max(...dataset.map((d) => d.ImportanceFactor));
+  
+  const normalizedDataset = dataset.map((d) => ({
+    UrgencyFactor: d.UrgencyFactor / maxUrgency,
+    ImportanceFactor: d.ImportanceFactor / maxImportance,
+    PriorityScore: d.PriorityScore, // Normalize if needed
+  }));
+
   const X = tf.tensor2d(
-    dataset.map((entry) => [entry.UrgencyFactor, entry.ImportanceFactor]),
-    [dataset.length, 2]
+    normalizedDataset.map((entry) => [entry.UrgencyFactor, entry.ImportanceFactor]),
+    [normalizedDataset.length, 2]
   );
   const y = tf.tensor2d(
-    dataset.map((entry) => [entry.PriorityScore]),
-    [dataset.length, 1]
+    normalizedDataset.map((entry) => [entry.PriorityScore]),
+    [normalizedDataset.length, 1]
   );
 
   const model = tf.sequential();
-  model.add(tf.layers.dense({ units: 1, inputShape: [2] }));
-  model.compile({ optimizer: "sgd", loss: "meanSquaredError" });
+  model.add(tf.layers.dense({ units: 8, inputShape: [2], activation: "relu" })); // Hidden layer
+  model.add(tf.layers.dense({ units: 1, activation: "relu" })); // Output layer
+
+  model.compile({ optimizer: "adam", loss: "meanSquaredError" });
 
   await model.fit(X, y, { epochs: 100 });
   return model;
@@ -81,6 +114,9 @@ async function classifyPetition(text) {
   console.log(response);
   let bestMatch = dataset.find((entry) => entry.Department === response.intent);
   console.log(bestMatch);
+  const weights = await model.getWeights()[0].array();
+  console.log("Model Weights:", weights);
+
 
   if (bestMatch && model) {
     const prediction = model.predict(
@@ -89,6 +125,7 @@ async function classifyPetition(text) {
         [1, 2]
       )
     );
+    console.log("Predicted Priority:", (await prediction.array())[0][0]);
     const predictedPriority = (await prediction.array())[0][0];
     return {
       Department: bestMatch.Department,
@@ -105,6 +142,9 @@ const fetchLastId = async () => {
     const lastId = rows[0]["count"];
     console.log("Last ID:", lastId);
     const year = new Date().getFullYear();
+    // const month = (new Date().getMonth() + 1).toString().padStart(2, '0');
+    // const date = new Date().getDate().toString().padStart(2, '0');
+    // return `${year}${month}${date}${String(lastId + 1).padStart(4, "0")}`;
     return `${year}PET${String(lastId + 1).padStart(3, "0")}`;
   } catch (error) {
     console.error("Error in fetching last number:", error);
@@ -169,6 +209,26 @@ const petition = async (req, res) => {
       const data = await fs.readFile(newPath, "utf8");
       // console.log("File content read successfully.");
       const classification = await classifyPetition(data);
+      let officer_id;
+
+      if(classification.Department == "land_management"){
+        officer_id = 'LM1';
+      }else if(classification.Department == "revenue"){
+        officer_id = 'R1';
+      }else if(classification.Department == 'welfare'){
+        officer_id = 'W1';
+      }
+
+
+
+      const sql1 = `INSERT INTO allotment (petition_number, officer_id, petition_status, priority) VALUES (?, ?, ?, ?);`;
+    const [result1] = await pool.query(sql1, [
+      newPetitionNumber,
+      officer_id,
+      "P",
+      classification.PriorityScore,
+    ]);
+
       res.json({
         petition_number: newPetitionNumber,
         Department: classification.Department,
