@@ -1,4 +1,5 @@
 import React, { useState } from 'react'; // Import React and useState for managing state
+import { useNavigate } from 'react-router-dom';
 import { Search, Mail, Shield } from 'lucide-react'; // Import icons from lucide-react
 import './Status.css'; // Import CSS file for styling
 import Header from '../Header/Header';
@@ -6,6 +7,8 @@ import axios from 'axios';
 
 // Create a component called Status
 const Status = () => {
+    const navigate = useNavigate();
+  
   // Create a state to store form inputs
   const [formData, setFormData] = useState({
     petition_number: '2025PET003', // Petition number input
@@ -73,7 +76,7 @@ const Status = () => {
     const { otp } = formData;
     
     // Check if OTP is valid
-    if (!otp || otp.length < 4) {
+    if (!otp || otp.length < 6) {
       setError('Please enter a valid OTP');
       return;
     }
@@ -81,11 +84,8 @@ const Status = () => {
     setVerifying(true); // Show loading
     setError(null);    // Clear errors
     
-    // Fake delay to simulate OTP verification
-    setTimeout(() => {
-      console.log('Verifying OTP:', otp);
-      setVerifying(false); // Hide loading
-    }, 1500); // Wait 1.5 seconds
+    navigate('/petition-status',{ state: {petition_number: formData.petition_number, aadhar: formData.aadhar, emailid: formData.emailid}});
+    // , { state: { user: data.user } });
   };
 
   // Everything inside return is what shows on the screen

@@ -9,7 +9,7 @@ function generateOTP() {
 }
 
 // POST route to send OTP
-send_otp =  async (req, res) => {
+const send_otp =  async (req, res) => {
     // const { email } = req.body;
     const  mailID  = "msrivenkatachalapathy@gmail.com";
     const otp = generateOTP();
