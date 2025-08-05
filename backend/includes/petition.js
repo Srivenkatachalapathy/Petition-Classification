@@ -1,5 +1,7 @@
 const pool = require("../config/db.js");
 const fs = require("fs").promises; // Using promises for async renaming
+// const { access, constants } = require('fs/promises');
+
 const path = require("path");
 const tf = require("@tensorflow/tfjs"); // Import TensorFlow.js
 const { NlpManager } = require("node-nlp");
@@ -12,6 +14,7 @@ const datasetPath = path.join(
   "data",
   "petition_dataset_with_priority.json"
 );
+const filePath = path.join(__dirname,'..', 'model.nlp');
 let dataset = [];
 
 (async () => {
@@ -31,11 +34,13 @@ async function loadDataset() {
 }
 (async () => {
   try {
-    await access("model.nlp"); // Check if file exists
+    await access(filePath); // Check if file exists
+    
     console.log("Loading trained model...");
-    await manager.load();
+    await manager.load(filePath);
   } catch {
     console.log("Training new model...");
+    console.log(filePath);
     await loadDataset();
     // manager.addDocument('en', 'Illegal encroachment on government land requesting immediate action.', 'petition.land_management');
     // manager.addDocument('en', 'Government land encroachment, legal action needed.', 'petition.land_management');
@@ -129,7 +134,8 @@ async function classifyPetition(text) {
     const predictedPriority = (await prediction.array())[0][0];
     return {
       Department: bestMatch.Department,
-      PriorityScore: Math.round(predictedPriority),
+      // PriorityScore: Math.round(predictedPriority),
+      PriorityScore: predictedPriority,
     };
   }
   return { Department: "Unknown", PriorityScore: 0 };
@@ -210,7 +216,7 @@ const petition = async (req, res) => {
       // console.log("File content read successfully.");
       const classification = await classifyPetition(data);
       let officer_id;
-
+      console.log(classification);
       if(classification.Department == "land_management"){
         officer_id = 'LM1';
       }else if(classification.Department == "revenue"){

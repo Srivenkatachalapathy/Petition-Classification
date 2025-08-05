@@ -21,31 +21,16 @@ const Dashboard = () => {
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
+  const [showAlert, setShowAlert] = useState(false);
+  const [inputValue, setInputValue] = useState("");
+  const [reject_temp, setReject_temp] = useState(false);
+  const [selectedPetitionId, setSelectedPetitionId] = useState(null);
+  const [actionType, setActionType] = useState(""); // "approved" or "rejected"
 
   const location = useLocation();
   console.log(location.state);
   const officer_id = location.state.user.officer_id;
   console.log(officer_id);
-
-  // Fetch petitions when component loads
-  // useEffect(() => {
-  //   setTimeout(() => {
-  //     // Sample petition data
-  //     const samplePetitions = [
-  //       { id: 'PET-2025-001', petitioner: 'Rahul Sharma', type: 'Land Dispute', status: 'pending', date: '2025-04-10' },
-  //       { id: 'PET-2025-002', petitioner: 'Priya Patel', type: 'Property Tax', status: 'approved', date: '2025-04-09' },
-  //       { id: 'PET-2025-003', petitioner: 'Amit Kumar', type: 'Building Permit', status: 'rejected', date: '2025-04-08' },
-  //       { id: 'PET-2025-004', petitioner: 'Sneha Gupta', type: 'Water Connection', status: 'pending', date: '2025-04-07' },
-  //       { id: 'PET-2025-005', petitioner: 'Vikram Singh', type: 'Road Repair', status: 'approved', date: '2025-04-06' },
-  //       { id: 'PET-2025-006', petitioner: 'Neha Reddy', type: 'Electricity Issue', status: 'pending', date: '2025-04-05' },
-  //       { id: 'PET-2025-007', petitioner: 'Rajesh Verma', type: 'Sanitation', status: 'rejected', date: '2025-04-04' },
-  //       { id: 'PET-2025-008', petitioner: 'Ananya Desai', type: 'Public Park', status: 'approved', date: '2025-04-03' },
-  //     ];
-
-  //     setPetitions(samplePetitions);
-  //     setLoading(false);
-  //   }, 1500); // Wait 1.5 seconds to simulate loading
-  // }, []);
 
   const fetchData = async () => {
     try {
@@ -69,19 +54,24 @@ const Dashboard = () => {
     fetchData();
   }, []);
 
-  const handleApprove = (petition_id, app_rej) => {
+  const handleApprove = (petition_id, app_rej,reason) => {
+    // setShowAlert(true);
+
     try {
       console.log("app-rej func");
-      const response = axios.post("http://localhost:5000/backend/app_rej", {
-        petition_id: petition_id,
-        app_rej: app_rej,
-      });
-      console.log(response);
-      fetchData();
-      if (response) {
-        console.log("fetching new data");
+        const response = axios.post("http://localhost:5000/backend/app_rej", {
+          petition_id: petition_id,
+          app_rej: app_rej,
+          reason: reason,
+        });
+        console.log(response);
         fetchData();
-      }
+        if (response) {
+          console.log("fetching new data");
+          fetchData();
+        }
+      closeAlert();
+      
     } catch (err) {}
   };
 
@@ -113,6 +103,19 @@ const Dashboard = () => {
     return "status-badge";
   };
 
+  const handleActionClick = (petition_id, action) => {
+    setSelectedPetitionId(petition_id);
+    console.log("handlingAction:",petition_id);
+    setActionType(action);
+    if (action === "rejected") {
+      console.log('rej');
+      setShowAlert(true); // show input for reason
+    } else {
+      console.log('app');
+      handleApprove(petition_id, action,"");
+    }
+  };
+
   // Filter petitions based on status and search
   const filteredPetitions = petitions.filter((petition) => {
     // Check filter
@@ -132,6 +135,12 @@ const Dashboard = () => {
 
     return true;
   });
+
+  const closeAlert = () => {
+    setReject_temp(false);
+    setShowAlert(false);
+    setInputValue(""); // optional: reset input
+  };
 
   return (
     <>
@@ -287,6 +296,34 @@ const Dashboard = () => {
                 </div>
               </div>
 
+              {showAlert && (
+                <div style={overlayStyle}>
+                  <div style={alertBoxStyle}>
+                    <p>Enter the Reason for Rejecting:</p>
+                    <input
+                      type="text"
+                      value={inputValue}
+                      onChange={(e) => setInputValue(e.target.value)}
+                      style={{ width: "100%", marginBottom: "10px" }}
+                    />
+                    <div style={{ textAlign: "right" }}>
+                      <button
+                        onClick={() => {
+                          setShowAlert(false);
+                          handleApprove(selectedPetitionId, actionType, inputValue);
+                        }}
+                      >
+                        Submit
+                      </button>
+                      {""}
+
+                      {/* <button onClick={setReject_temp(true)}>Submit</button>{" "} */}
+                      <button onClick={closeAlert}>Cancel</button>
+                    </div>
+                  </div>
+                </div>
+              )}
+
               {/* Loading, Empty, or Table Display */}
               {loading ? (
                 <div className="dashboard-loading">
@@ -363,7 +400,7 @@ const Dashboard = () => {
                                 <button
                                   className="dashboard-action-button approve"
                                   onClick={() =>
-                                    handleApprove(petition.id, "approved")
+                                    handleActionClick(petition.id, "approved")
                                   }
                                 >
                                   Approve
@@ -371,7 +408,7 @@ const Dashboard = () => {
                                 <button
                                   className="dashboard-action-button reject"
                                   onClick={() =>
-                                    handleApprove(petition.id, "rejected")
+                                    handleActionClick(petition.id, "rejected")
                                   }
                                 >
                                   Reject
@@ -391,6 +428,27 @@ const Dashboard = () => {
       </div>
     </>
   );
+};
+
+const overlayStyle = {
+  position: "fixed",
+  top: 0,
+  left: 0,
+  width: "100vw",
+  height: "100vh",
+  backgroundColor: "rgba(0,0,0,0.5)",
+  display: "flex",
+  justifyContent: "center",
+  alignItems: "center",
+  zIndex: 999,
+};
+
+const alertBoxStyle = {
+  backgroundColor: "#fff",
+  padding: "20px",
+  borderRadius: "8px",
+  width: "300px",
+  boxShadow: "0 0 10px rgba(0,0,0,0.3)",
 };
 
 export default Dashboard;

@@ -22,15 +22,15 @@ const dashboard =  async (req, res) => {
 const app_rej = (req, res) => {
     console.log(req.body);
     try {
-        const {petition_id, app_rej} = req.body;
+        const {petition_id, app_rej, reason} = req.body;
         if(app_rej == 'approved'){
             console.log("approving");
-            const sql = `UPDATE allotment SET petition_status='A' WHERE petition_number=? AND petition_status='P';`;
-            const result =  pool.query(sql, petition_id);
+            const sql = `UPDATE allotment SET petition_status='A', reason=? WHERE petition_number=? AND petition_status='P';`;
+            const result =  pool.query(sql, [reason, petition_id]);
         }else if(app_rej == 'rejected'){
             console.log("rejecting");
-            const sql = `UPDATE allotment SET petition_status='R' WHERE petition_number=? AND petition_status='P';`;
-            const result =  pool.query(sql, petition_id);
+            const sql = `UPDATE allotment SET petition_status='R', reason=? WHERE petition_number=? AND petition_status='P';`;
+            const result =  pool.query(sql, [reason, petition_id]);
         }
         res.status(200).json({message: 'App_rej executed successfully'});
     }catch(err){
